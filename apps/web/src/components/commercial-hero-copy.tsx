@@ -8,9 +8,9 @@ import { useI18n } from "@/components/i18n-provider";
 
 const copy = {
   en: {
-    eyebrow: "Privacy for important organizational work",
-    title: "Your private work should stay private.",
-    body: "Salaries. Decisions. Approvals. Bids. Financial records. Organizations should not have to make sensitive information public just to work with confidence.",
+    eyebrow: "Global enterprise privacy and coordination",
+    title: "Different worlds. One standard of trust.",
+    body: "PrivateDAO connects traditional and blockchain-native organizations through private workflows, controlled decisions, and verifiable outcomes. Keep your data private. Work across systems and borders.",
     solutions: "See the solutions",
     contact: "Talk to PrivateDAO",
     checks: ["Keep sensitive work private", "Approve with confidence", "Share only what matters"],

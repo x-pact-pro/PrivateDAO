@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Bot, BookOpen, CheckCircle2, ChevronDown, Code2, Coins, FileCheck2, Gavel, Landmark, Menu, Network, ShieldCheck, Users, WalletCards, X } from "lucide-react";
+import { ArrowUpRight, Bot, BookOpen, CheckCircle2, ChevronDown, Code2, FileCheck2, Gavel, Landmark, Menu, Network, ShieldCheck, Users, WalletCards, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -14,7 +14,7 @@ type MenuColumn = { title: string; links: readonly MenuLink[] };
 
 const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> = {
   Use: {
-    label: "Use",
+    label: "Solutions",
     columns: [
       { title: "Run private operations", links: [
         { href: "/payroll", label: "Confidential Payroll", description: "Pay people without publishing salaries.", icon: WalletCards },
@@ -22,7 +22,6 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
         { href: "/govern", label: "Private Governance", description: "Make decisions with the right people.", icon: Users },
       ] },
       { title: "Transact privately", links: [
-        { href: "/wallet", label: "PDAO Wallet", description: "View Mainnet assets and continue into a service.", icon: WalletCards },
         { href: "/auctions", label: "Confidential Auctions", description: "Keep competing offers private until the result.", icon: Gavel },
         { href: "/payments", label: "Private Settlement", description: "Move an approved transaction through its final step.", icon: WalletCards },
       ] },
@@ -38,7 +37,6 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
       { title: "Build with PrivateDAO", links: [
         { href: "/developers", label: "Developers", description: "Connect trusted workflows to your product.", icon: Code2 },
         { href: "/developers/blind-policy-api", label: "API resources", description: "Use verification and receipt surfaces from your system.", icon: Network },
-        { href: "/agents", label: "Agent ecosystem", description: "Discover bounded services with checkable results.", icon: Bot },
       ] },
       { title: "Integration resources", links: [
         { href: "/integrations", label: "Integrations", description: "See the paths into existing organizational systems.", icon: Network },
@@ -48,7 +46,7 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
     ],
   },
   Learn: {
-    label: "Learn",
+    label: "Why PrivateDAO",
     columns: [
       { title: "The idea", links: [
         { href: "/thesis", label: "Why privacy", description: "Why important work should not become public by default.", icon: ShieldCheck },
@@ -61,16 +59,12 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
       ] },
     ],
   },
-  PDAO: {
-    label: "PDAO",
+  Ecosystem: {
+    label: "PrivateDAO Ecosystem",
     columns: [
-      { title: "The ecosystem", links: [
-        { href: "/token", label: "PDAO", description: "Official token information and current utility.", icon: Coins },
-        { href: "https://agents.privatedao.org/", label: "Agent Marketplace", description: "Discover services for autonomous systems.", icon: Bot, external: true },
-      ] },
-      { title: "Stay connected", links: [
-        { href: "/contact", label: "Contact PrivateDAO", description: "Bring us the work that needs to stay private.", icon: Users },
-        { href: "/community", label: "Community", description: "Follow the people building the ecosystem.", icon: Users },
+      { title: "Independent products", links: [
+        { href: "https://agents.pdaowallet.com", label: "Agent Exchange", description: "agents.pdaowallet.com", icon: Bot, external: true },
+        { href: "https://pdaowallet.com", label: "PDAO Wallet", description: "pdaowallet.com", icon: WalletCards, external: true },
       ] },
     ],
   },

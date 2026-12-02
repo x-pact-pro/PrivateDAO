@@ -10,15 +10,15 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = buildRouteMetadata({
   title: "The Coordination Thesis",
   description:
-    "The PrivateDAO coordination thesis: the least decentralized part of every DAO is everything before and after the vote.",
+    "One coordination layer for private work and trusted outcomes across Web2, Web3 and different regulatory environments.",
   path: "/thesis",
-  keywords: ["PrivateDAO thesis", "coordination thesis", "DAO coordination", "confidential coordination infrastructure"],
+  keywords: ["PrivateDAO thesis", "coordination thesis", "enterprise interoperability", "confidential coordination infrastructure"],
 });
 
 const buyerGroups = [
-  ["Growing teams", "Keep payroll, approvals, and sensitive records controlled as the organization moves beyond a handful of operators."],
-  ["Organizations and markets", "Coordinate treasury decisions, bids, and governance without exposing sensitive intent too early."],
-  ["Public institutions", "Preserve private working information while making the final outcome easier to review and trust."],
+  ["Traditional organizations", "Keep familiar business systems and protect payroll, procurement, approvals and records. Adopt verification without having to adopt cryptocurrency."],
+  ["Blockchain-native organizations", "Add private coordination and clear policies to supported onchain workflows. Share evidence without exposing sensitive intent."],
+  ["Connected organizations", "Enable cooperation between companies, public institutions, suppliers and auditors that operate under different systems and rules."],
 ] as const;
 
 const outcomes = [
@@ -28,17 +28,17 @@ const outcomes = [
 ] as const;
 
 const adoptionPaths = [
-  ["Stay with the workflow", "A company can use PrivateDAO for payroll, approvals, records, or procurement without becoming a Web3 or crypto company."],
-  ["Add Web3 capability when useful", "A data custodian, service provider, or enterprise platform can add verifiable onchain outcomes without rebuilding its customer experience."],
-  ["Choose the right product", "Payroll, treasury, governance, auctions, and verification each solve a business problem first; infrastructure stays behind the workflow."],
+  ["Keep your systems", "Start with payroll, procurement, governance or verification. Keep local data and execution within approved systems."],
+  ["Choose the right execution", "The kernel separates business rules from the execution provider. Use supported blockchain capabilities where permitted and private infrastructure where available."],
+  ["Share trust across boundaries", "Imagine a buyer and a supplier using different systems: each keeps its own confidential records and payment arrangements, while both can verify the agreed outcome."],
 ] as const;
 
 export default function ThesisPage() {
   return (
     <OperationsShell
       eyebrow="The Coordination Thesis"
-      title="Organizations should not have to expose their working data to prove that work was done properly."
-      description="PrivateDAO gives companies, institutions, governments, and financial teams a simple way to run sensitive workflows with privacy and accountability in the same process."
+      title="Different worlds. One standard of trust."
+      description="PrivateDAO connects traditional and blockchain-native organizations through private workflows, controlled decisions and verifiable outcomes. Work across systems and borders without exposing sensitive information."
       navigationMode="focused"
       badges={[
         { label: "Enterprise privacy", variant: "cyan" },
@@ -51,8 +51,8 @@ export default function ThesisPage() {
           <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#175cd3]" />
           <div>
             <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">Why this matters</div>
-            <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">Privacy is not the opposite of accountability.</h2>
-            <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">It is the operating condition that lets people make honest decisions, protect commercial information, and still give the right audience confidence in the result.</p>
+            <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">Privacy is the foundation of trusted cooperation.</h2>
+            <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">Every organization deserves to protect its people, decisions and commercial information while giving authorized partners the evidence they need to trust the result.</p>
           </div>
         </div>
       </section>
@@ -68,16 +68,16 @@ export default function ThesisPage() {
 
       <section className="rounded-[24px] bg-[#10233f] p-6 text-white sm:p-8">
         <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#9fc7ff]">What changes</div>
-        <h2 className="mt-3 max-w-3xl text-2xl font-semibold tracking-[-0.03em] sm:text-4xl">The customer sees a workflow. The complexity stays behind it.</h2>
+        <h2 className="mt-3 max-w-3xl text-2xl font-semibold tracking-[-0.03em] sm:text-4xl">One workflow. Different execution environments.</h2>
         <div className="mt-6 grid gap-3 md:grid-cols-3">
           {outcomes.map(([title, body]) => <div key={title} className="rounded-[16px] border border-white/15 bg-white/10 p-4"><div className="font-semibold">{title}</div><p className="mt-2 text-sm leading-6 text-[#d5e2f3]">{body}</p></div>)}
         </div>
       </section>
 
       <section className="enterprise-card rounded-[24px] p-6 sm:p-8">
-        <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">A practical path into Web3</div>
-        <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">You do not have to become a Web3 company to use Web3 capability.</h2>
-        <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">PrivateDAO lets an organization start with a familiar business workflow, then add wallet, network, or verifiable settlement capability only where it creates value.</p>
+        <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">Connecting Web2 and Web3</div>
+        <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">Technology should connect organizations, not divide them.</h2>
+        <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">Our vision is one kernel for traditional systems, private infrastructure and supported public networks. In markets that restrict cryptocurrency, a dedicated non-crypto execution path is a roadmap priority. Share only permitted evidence across boundaries; never use the system to bypass local rules.</p>
         <div className="mt-7 grid gap-3 md:grid-cols-3">
           {adoptionPaths.map(([title, body], index) => <article key={title} className="rounded-[16px] border border-[#dce5f0] bg-[#f7f9fc] p-5"><div className="text-sm font-bold text-[#175cd3]">0{index + 1}</div><h3 className="mt-3 font-semibold text-[#10233f]">{title}</h3><p className="mt-2 text-sm leading-7 text-[#5d6d82]">{body}</p></article>)}
         </div>
@@ -85,7 +85,7 @@ export default function ThesisPage() {
 
       <section className="enterprise-card rounded-[24px] p-6 sm:p-8">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <div><div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">Start with one workflow</div><h2 className="mt-3 text-2xl font-semibold text-[#10233f]">See where privacy creates the most value for your organization.</h2></div>
+          <div><div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">Start with one workflow</div><h2 className="mt-3 text-2xl font-semibold text-[#10233f]">One kernel. Different markets. Verifiable outcomes.</h2></div>
           <Link href="/contact" className={cn(buttonVariants({ size: "sm" }))}>Talk to PrivateDAO <ArrowRight className="h-4 w-4" /></Link>
         </div>
       </section>
