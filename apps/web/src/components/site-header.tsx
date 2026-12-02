@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, BookOpen, CheckCircle2, ChevronDown, Code2, FileCheck2, Gavel, Landmark, Menu, Network, ShieldCheck, Users, WalletCards, X } from "lucide-react";
+import { ArrowUpRight, Bot, BookOpen, CheckCircle2, ChevronDown, Code2, FileCheck2, Gavel, Landmark, Menu, Network, ShieldCheck, Users, WalletCards, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -59,12 +59,12 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
       ] },
     ],
   },
-  Company: {
-    label: "Company",
+  Ecosystem: {
+    label: "PrivateDAO Ecosystem",
     columns: [
-      { title: "Stay connected", links: [
-        { href: "/contact", label: "Contact PrivateDAO", description: "Bring us the work that needs to stay private.", icon: Users },
-        { href: "/community", label: "Community", description: "Follow the people building the ecosystem.", icon: Users },
+      { title: "Independent products", links: [
+        { href: "https://agents.pdaowallet.com", label: "Agent Exchange", description: "agents.pdaowallet.com", icon: Bot, external: true },
+        { href: "https://pdaowallet.com", label: "PDAO Wallet", description: "pdaowallet.com", icon: WalletCards, external: true },
       ] },
     ],
   },
