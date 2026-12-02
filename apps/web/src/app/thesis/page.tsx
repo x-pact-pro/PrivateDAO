@@ -10,9 +10,9 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = buildRouteMetadata({
   title: "The Coordination Thesis",
   description:
-    "The PrivateDAO coordination thesis: the least decentralized part of every DAO is everything before and after the vote.",
+    "One privacy and coordination layer for organizations across Web2, Web3, and different regulatory environments.",
   path: "/thesis",
-  keywords: ["PrivateDAO thesis", "coordination thesis", "DAO coordination", "confidential coordination infrastructure"],
+  keywords: ["PrivateDAO thesis", "coordination thesis", "enterprise interoperability", "confidential coordination infrastructure"],
 });
 
 const buyerGroups = [
@@ -28,17 +28,17 @@ const outcomes = [
 ] as const;
 
 const adoptionPaths = [
-  ["Stay with the workflow", "A company can use PrivateDAO for payroll, approvals, records, or procurement without becoming a Web3 or crypto company."],
-  ["Add Web3 capability when useful", "A data custodian, service provider, or enterprise platform can add verifiable onchain outcomes without rebuilding its customer experience."],
-  ["Choose the right product", "Payroll, treasury, governance, auctions, and verification each solve a business problem first; infrastructure stays behind the workflow."],
+  ["Traditional organizations", "Start with familiar payroll, approvals, records, or procurement. Keep sensitive data and execution within approved systems."],
+  ["Blockchain-native organizations", "Use supported blockchain execution where permitted, with private inputs and verifiable results."],
+  ["Work together across boundaries", "Share permitted proofs, approvals, and outcomes with partners using different systems, without requiring shared payment rails or exposing confidential records."],
 ] as const;
 
 export default function ThesisPage() {
   return (
     <OperationsShell
       eyebrow="The Coordination Thesis"
-      title="Organizations should not have to expose their working data to prove that work was done properly."
-      description="PrivateDAO gives companies, institutions, governments, and financial teams a simple way to run sensitive workflows with privacy and accountability in the same process."
+      title="Different worlds. One standard of trust."
+      description="Organizations should be able to work together across systems and borders without exposing their sensitive data. PrivateDAO brings privacy, control, and verification into one coordination layer."
       navigationMode="focused"
       badges={[
         { label: "Enterprise privacy", variant: "cyan" },
@@ -75,9 +75,9 @@ export default function ThesisPage() {
       </section>
 
       <section className="enterprise-card rounded-[24px] p-6 sm:p-8">
-        <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">A practical path into Web3</div>
-        <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">You do not have to become a Web3 company to use Web3 capability.</h2>
-        <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">PrivateDAO lets an organization start with a familiar business workflow, then add wallet, network, or verifiable settlement capability only where it creates value.</p>
+        <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">Connecting Web2 and Web3</div>
+        <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">Technology should connect organizations, not divide them.</h2>
+        <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">Our vision is one kernel with different execution environments: traditional enterprise systems, private infrastructure, and public networks where permitted. Organizations in markets that restrict cryptocurrency can use a dedicated non-crypto execution path as it becomes available. Only authorized evidence crosses boundaries; restricted assets do not.</p>
         <div className="mt-7 grid gap-3 md:grid-cols-3">
           {adoptionPaths.map(([title, body], index) => <article key={title} className="rounded-[16px] border border-[#dce5f0] bg-[#f7f9fc] p-5"><div className="text-sm font-bold text-[#175cd3]">0{index + 1}</div><h3 className="mt-3 font-semibold text-[#10233f]">{title}</h3><p className="mt-2 text-sm leading-7 text-[#5d6d82]">{body}</p></article>)}
         </div>

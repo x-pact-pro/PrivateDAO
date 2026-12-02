@@ -28,8 +28,8 @@ export default function EnterprisePage() {
   return (
     <OperationsShell
       eyebrow="Enterprise"
-      title="PrivateDAO for organizations that need private workflows and public verification."
-      description="Deploy Proof Workflows, Private Governance, and Treasury Coordination with audit-ready records, private data boundaries, and customer-controlled rollout options."
+      title="Private operations. Shared trust. Across every market."
+      description="Coordinate sensitive work across traditional systems and supported blockchain networks. Explore private deployment and non-crypto execution options designed around local requirements."
       navigationMode="guided"
       badges={[
         { label: "Private deployment", variant: "cyan" },

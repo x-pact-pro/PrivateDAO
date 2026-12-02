@@ -1,9 +1,9 @@
 import { supportedLocales } from "@/lib/i18n";
 
 export const siteName = "PrivateDAO";
-export const siteTitle = "PrivateDAO | Private decisions. Verifiable outcomes.";
+export const siteTitle = "PrivateDAO | Global Enterprise Privacy & Coordination";
 export const siteDescription =
-  "PrivateDAO is software and Web3 infrastructure for organizations that need private workflows, controlled execution, and verifiable outcomes.";
+  "PrivateDAO connects traditional and blockchain-native organizations through private workflows, controlled execution, and verifiable outcomes across systems and borders.";
 export const siteUrl = process.env.NEXT_PUBLIC_LIVE_SITE_URL?.replace(/\/+$/, "") ?? "https://privatedao.org";
 export const defaultOgImage = `${siteUrl}/assets/privatedao-social-card.png`;
 export const companyLocation = "Warsaw, Poland";

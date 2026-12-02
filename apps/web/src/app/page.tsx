@@ -5,12 +5,11 @@ import { ArrowUpRight } from "lucide-react";
 import { Suspense } from "react";
 
 import { LegacyEntryBridge } from "@/components/legacy-entry-bridge";
-import { AgentExchangeDemoPanel } from "@/components/agent-exchange-demo-panel";
 import { CommercialHeroCopy } from "@/components/commercial-hero-copy";
 import { NetworkMarquee } from "@/components/network-marquee";
 import { OrganizationFitSelector } from "@/components/organization-fit-selector";
 import { buildBrandHomeMetadata } from "@/lib/route-metadata";
-import { commercialProductGroups, ecosystemCommercialProducts } from "@/lib/commercial-product-map";
+import { commercialProductGroups } from "@/lib/commercial-product-map";
 
 export const metadata: Metadata = buildBrandHomeMetadata();
 
@@ -22,7 +21,7 @@ const solutionGroups = commercialProductGroups.slice(0, 3).map((group) => ({
 
 const principles = [
   ["Private by design", "Sensitive inputs stay bounded to the people and policies that need them."],
-  ["Wallet-agnostic", "Your team starts with the workflow. The right wallet, network, and provider appear only when execution requires them."],
+  ["Infrastructure-independent", "Your team starts with the workflow. Choose an execution environment that fits your systems and local rules."],
   ["Outcome-led", "Every workflow ends with a clear decision, receipt, or verification path."],
 ] as const;
 
@@ -63,9 +62,6 @@ export default function HomePage() {
 
         <NetworkMarquee />
 
-        <section className="mx-auto w-full max-w-7xl px-4 pt-4 sm:px-6 lg:px-8">
-          <AgentExchangeDemoPanel />
-        </section>
 
         <section className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
           <div className="grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
@@ -113,7 +109,7 @@ export default function HomePage() {
           <div className="max-w-3xl">
             <div className="commercial-eyebrow">Two ways in</div>
             <h2 className="commercial-section-title mt-4">Meet your organization where it is.</h2>
-            <p className="commercial-section-lead mt-5">PrivateDAO is one infrastructure layer for organizations already operating onchain and organizations adding Web3 capability for the first time.</p>
+            <p className="commercial-section-lead mt-5">One coordination layer for traditional organizations, blockchain-native teams, and the partners they work with.</p>
           </div>
           <div className="mt-10 grid gap-5 lg:grid-cols-2">
             <article className="solution-group">
@@ -123,9 +119,9 @@ export default function HomePage() {
               <Link href="/products" className="commercial-text-link mt-6">Explore the product layer <ArrowUpRight className="h-4 w-4" /></Link>
             </article>
             <article className="solution-group">
-              <div className="solution-group-label">Not in Web3 yet?</div>
-              <h3>Add Web3 capability without rebuilding around crypto.</h3>
-              <p className="mt-4 max-w-xl text-base leading-7 text-[#52647d]">Start with the workflow your organization already understands. Add wallet signing, network execution, digital assets, or verifiable outcomes only where they create business value.</p>
+              <div className="solution-group-label">Operating in Web2?</div>
+              <h3>Keep your systems. Add verifiable trust.</h3>
+              <p className="mt-4 max-w-xl text-base leading-7 text-[#52647d]">Start with familiar business workflows. Our enterprise deployment vision supports private execution without cryptocurrency, including in markets where digital assets are restricted.</p>
               <Link href="/thesis" className="commercial-text-link mt-6">Read the thesis <ArrowUpRight className="h-4 w-4" /></Link>
             </article>
           </div>
@@ -134,8 +130,8 @@ export default function HomePage() {
         <section className="mx-auto w-full max-w-7xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
           <div className="max-w-3xl">
             <div className="commercial-eyebrow">What privacy looks like in practice</div>
-            <h2 className="commercial-section-title mt-4">Join the digital economy without giving up control.</h2>
-            <p className="commercial-section-lead mt-5">PrivateDAO helps an organization use blockchain coordination while keeping its internal decisions, people, and commercial context private. You do not need to become a Web3 or crypto company to add that capability.</p>
+            <h2 className="commercial-section-title mt-4">Work together without giving up control.</h2>
+            <p className="commercial-section-lead mt-5">Organizations should be able to cooperate across technologies and jurisdictions without exposing sensitive information or bypassing local rules.</p>
           </div>
           <div className="mt-10 grid gap-4 md:grid-cols-2">
             {realWorldExamples.map(([title, body], index) => (
@@ -155,18 +151,8 @@ export default function HomePage() {
 
         <section className="mx-auto w-full max-w-7xl px-4 pb-20 sm:px-6 lg:px-8 lg:pb-28">
           <div className="commercial-ecosystem-band">
-            <div>
-              <div className="commercial-eyebrow">Beyond the workflow</div>
-              <h2 className="commercial-section-title mt-4">The same trust model, extended to software and people.</h2>
-              <p className="commercial-section-lead mt-5">Agent services remain an independent product, connected by the same ideas: privacy, boundaries, evidence, and coordination.</p>
-            </div>
-            <div className="commercial-ecosystem-links">
-              {ecosystemCommercialProducts.flatMap((group) => group.products).map((product) => {
-                const external = product.href.startsWith("http");
-                const content = <><div><strong>{product.title}</strong><span>{product.summary}</span></div><ArrowUpRight className="h-5 w-5 shrink-0 text-[#175cd3]" /></>;
-                return external ? <a key={product.title} href={product.href} target="_blank" rel="noreferrer" className="solution-item group">{content}</a> : <Link key={product.title} href={product.href} className="solution-item group">{content}</Link>;
-              })}
-            </div>
+            <div><div className="commercial-eyebrow">Across borders and systems</div><h2 className="commercial-section-title mt-4">Different systems. Shared trust.</h2><p className="commercial-section-lead mt-5">Our vision is to connect traditional and blockchain-based organizations through private workflows and verifiable outcomes, without requiring cryptocurrency in markets where it is restricted.</p></div>
+            <div className="commercial-ecosystem-links"><Link href="/thesis" className="solution-item group"><div><strong>One coordination layer</strong><span>Keep local execution separate while sharing permitted evidence.</span></div><ArrowUpRight className="h-5 w-5 shrink-0 text-[#175cd3]" /></Link><Link href="/contact" className="solution-item group"><div><strong>Enterprise AI workflows</strong><span>Explore policy-controlled automation, human approvals, and reviewable results.</span></div><ArrowUpRight className="h-5 w-5 shrink-0 text-[#175cd3]" /></Link></div>
           </div>
         </section>
 
