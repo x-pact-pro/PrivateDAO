@@ -117,12 +117,13 @@ jobs:
           mkdir -p dist/release
           git archive --format=tar.gz --prefix=PrivateDAO/ HEAD \
             package.json package-lock.json tsconfig.json \
-            scripts apps/web/src/lib docs migrations zk idl \
+            scripts apps/web/src/lib docs migrations zk idl packages/privatedao-runtime \
             deploy/primary-host/docker-compose.yml \
             deploy/primary-host/read-node.Dockerfile \
             deploy/primary-host/Caddyfile \
             deploy/primary-host/.env.example \
             > dist/release/privatedao-primary-host-source.tar.gz
+          tar -tzf dist/release/privatedao-primary-host-source.tar.gz | grep -Fxq 'PrivateDAO/packages/privatedao-runtime/src/payroll-contract.cjs'
           sha256sum dist/release/privatedao-primary-host-source.tar.gz \
             > dist/release/privatedao-primary-host-source.tar.gz.sha256
 
