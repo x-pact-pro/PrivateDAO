@@ -25,7 +25,6 @@ import { TrackTechnologyGrid } from "@/components/track-technology-grid";
 import { useI18n } from "@/components/i18n-provider";
 import { WalletConnectButton } from "@/components/wallet-connect-button";
 import type { SupportedLocale } from "@/lib/i18n";
-import { VERIFIED_PDAO_HOLDERS_URL } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
 
 const homeCopyByLocale: Record<
@@ -1103,14 +1102,7 @@ export function HomeShell() {
                 <Link className={cn(buttonVariants({ size: "lg", variant: "secondary" }))} href="/documents/technical-verification-status-2026">
                   Read technical verification
                 </Link>
-                <a
-                  className={cn(buttonVariants({ size: "lg", variant: "outline" }))}
-                  href={VERIFIED_PDAO_HOLDERS_URL}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Join verified PDAO community
-                </a>
+
               </div>
             </CardContent>
           </Card>
