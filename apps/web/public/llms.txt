@@ -37,6 +37,7 @@ Commercial Product Lines:
 - Ecosystem: Agent Marketplace and verified integration surfaces for autonomous systems.
 Chain Strategy: Capability-gated and evidence-first. A network is presented as live for a product only after the corresponding runtime and verification evidence are available; the workflow remains independent of the underlying network.
 Founder: Fahd Kotb
+Builder background: Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon. Sources: https://colosseum.com/arena/profiles/PrivateDAO and https://seekertracker.com/dapps/com.pdaowallet
 Official Owner / Operator: Fahd Kotb / Eslam Kotb (X-PACT)
 Website: https://privatedao.org
 PDAO Wallet (separate project): https://pdaowallet.com/

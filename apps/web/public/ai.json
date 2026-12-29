@@ -551,5 +551,13 @@
     "/api-status/"
   ],
   "pdao_wallet": "https://pdaowallet.com/",
-  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html"
+  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html",
+  "builder_background": {
+    "description": "Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon.",
+    "sources": [
+      "https://colosseum.com/arena/profiles/PrivateDAO",
+      "https://seekertracker.com/dapps/com.pdaowallet",
+      "https://superteam.fun/earn/t/Private-dao-1"
+    ]
+  }
 }

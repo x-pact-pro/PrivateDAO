@@ -79,6 +79,7 @@ Use the public product pages, proof routes, evidence manifest, and network capab
 ## Founder and ownership
 
 Founder: Fahd Kotb. Official ownership and operation: Fahd Kotb / Eslam Kotb under X-PACT. The implementation repository is access-controlled. Public product, evidence, rights, and discovery surfaces are published on the official website.
+Builder background: Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon. Sources: https://colosseum.com/arena/profiles/PrivateDAO and https://seekertracker.com/dapps/com.pdaowallet
 
 ## Machine-readable resources
 
