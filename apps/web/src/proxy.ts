@@ -98,9 +98,9 @@ const retiredPdaoTokenViewerSlugs = new Set([
 export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname.replace(/\/+$/, "") || "/";
   if (pathname === "/wallet" || pathname.startsWith("/wallet/")) return NextResponse.redirect("https://pdaowallet.com/", 308);
-  if (pathname === "/viewer") return new NextResponse(null, { status: 410 });
-  const historicalViewerPath = pathname.match(/^\/(?:viewer|documents)\/(.+)$/)?.[1];
-  if (historicalViewerPath && retiredPdaoTokenViewerSlugs.has(historicalViewerPath)) return new NextResponse(null, { status: 410 });
+  if (pathname === "/viewer" || pathname.startsWith("/viewer/")) return new NextResponse(null, { status: 410 });
+  const historicalDocumentSlug = pathname.match(/^\/documents\/([^/]+)/)?.[1];
+  if (historicalDocumentSlug && retiredPdaoTokenViewerSlugs.has(historicalDocumentSlug)) return new NextResponse(null, { status: 410 });
   if (pathname === "/token" || pathname.startsWith("/token/") || pathname === "/token.json" || pathname === "/assets/pdao-token.json" || pathname === "/documents/token-architecture" || pathname.startsWith("/documents/token-architecture/") || pathname === "/documents/pdao-token-surface" || pathname.startsWith("/documents/pdao-token-surface/")) return new NextResponse(null, { status: 410 });
   const destination = legacyRedirects[pathname];
   if (destination) {
