@@ -43,11 +43,11 @@
     },
     {
       "name": "Agent Exchange",
-      "url": "https://agents.pdaowallet.com/"
+      "url": "https://agents.privatedao.org/"
     }
   ],
   "agent_exchange": {
-    "mcp": "https://agents.pdaowallet.com/mcp",
+    "mcp": "https://agents.privatedao.org/mcp",
     "transport": "streamable-http",
     "status": "Use the live endpoint and service catalog for current capabilities."
   },
