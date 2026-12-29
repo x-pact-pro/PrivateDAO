@@ -29,8 +29,8 @@ function main() {
 
   const metadata = JSON.parse(fs.readFileSync(metadataPath, "utf8")) as PdaoMetadata;
   const readme = fs.readFileSync(path.resolve("README.md"), "utf8");
-  const tokenDoc = fs.readFileSync(path.resolve("docs/token.md"), "utf8");
-  const pdaoDoc = fs.readFileSync(path.resolve("docs/pdao-token.md"), "utf8");
+  const tokenDoc = fs.readFileSync(path.resolve("docs/archive/testnet-token/design.md"), "utf8");
+  const pdaoDoc = fs.readFileSync(path.resolve("docs/archive/testnet-token/issuance.md"), "utf8");
 
   assert(metadata.name === "PrivateDAO Governance Token", "PDAO metadata name mismatch");
   assert(metadata.symbol === "PDAO", "PDAO metadata symbol mismatch");
@@ -57,21 +57,13 @@ function main() {
     "PDAO metadata files are missing the canonical logo",
   );
 
-  for (const fragment of [
-    "docs/pdao-token.md",
-    "docs/pdao-attestation.generated.json",
-    proof.pdaoToken.mint,
-    "1,000,000 PDAO",
-  ]) {
-    assert(readme.includes(fragment), `README is missing token surface fragment: ${fragment}`);
-  }
-
+  assert(readme.includes("https://pdaowallet.com/pdao-wallet-whitepaper.html"), "README must point to the current wallet whitepaper");
   for (const fragment of [
     "Token Name: `PrivateDAO Governance Token`",
     "Symbol: `PDAO`",
     "Launch Platform: `DeAura`",
   ]) {
-    assert(tokenDoc.includes(fragment), `docs/token.md is missing token architecture fragment: ${fragment}`);
+    assert(tokenDoc.includes(fragment), `docs/archive/testnet-token/design.md is missing token architecture fragment: ${fragment}`);
   }
 
   for (const fragment of [
@@ -87,13 +79,13 @@ function main() {
     "docs/assets/pdao-token.json",
     "Mint authority: `disabled`",
   ]) {
-    assert(pdaoDoc.includes(fragment), `docs/pdao-token.md is missing token surface fragment: ${fragment}`);
+    assert(pdaoDoc.includes(fragment), `docs/archive/testnet-token/issuance.md is missing token surface fragment: ${fragment}`);
   }
 
   if (proof.pdaoToken.canonicalGovernanceDao) {
     assert(
       pdaoDoc.includes(proof.pdaoToken.canonicalGovernanceDao),
-      "docs/pdao-token.md is missing canonical governance DAO reference",
+      "docs/archive/testnet-token/issuance.md is missing canonical governance DAO reference",
     );
   }
 

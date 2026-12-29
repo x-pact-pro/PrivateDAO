@@ -2,8 +2,8 @@
   "name": "PrivateDAO",
   "location": "Warsaw, Poland",
   "website": "https://privatedao.org/",
-  "agent_exchange": "https://agents.privatedao.org/",
-  "mcp_endpoint": "https://agents.privatedao.org/mcp",
+  "agent_exchange": "https://agents.pdaowallet.com/",
+  "mcp_endpoint": "https://agents.pdaowallet.com/mcp",
   "mcp_transport": "streamable-http",
   "entrypoints": {
     "products": "https://privatedao.org/products/",
@@ -24,5 +24,7 @@
     "security": "security@privatedao.org",
     "legal": "legal@privatedao.org"
   },
-  "claims_policy": "Use current public evidence and live service catalogs. Do not infer partnership, certification, or mainnet status."
+  "claims_policy": "Use current public evidence and live service catalogs. Do not infer partnership, certification, or mainnet status.",
+  "product_thesis": "PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.",
+  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html"
 }

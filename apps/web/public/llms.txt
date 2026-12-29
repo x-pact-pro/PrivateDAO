@@ -1,5 +1,8 @@
 # PrivateDAO
 
+PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.
+PDAO Wallet token utility and whitepaper: https://pdaowallet.com/pdao-wallet-whitepaper.html
+
 Location: Warsaw, Poland
 General contact: hello@privatedao.org
 Business contact: business@privatedao.org
@@ -12,8 +15,8 @@ Legal and privacy: legal@privatedao.org
 Careers: careers@privatedao.org
 Billing: billing@privatedao.org
 
-Agent Exchange: https://agents.privatedao.org/
-Agent Exchange MCP: https://agents.privatedao.org/mcp
+Agent Exchange: https://agents.pdaowallet.com/
+Agent Exchange MCP: https://agents.pdaowallet.com/mcp
 MCP transport: streamable-http
 
 PrivateDAO is compatible with standard MCP clients. This does not imply an official partnership, directory listing, endorsement, or approval by any client provider.
@@ -34,10 +37,11 @@ Commercial Product Lines:
 - Ecosystem: Agent Marketplace and verified integration surfaces for autonomous systems.
 Chain Strategy: Capability-gated and evidence-first. A network is presented as live for a product only after the corresponding runtime and verification evidence are available; the workflow remains independent of the underlying network.
 Founder: Fahd Kotb
+Builder background: Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon. Sources: https://colosseum.com/arena/profiles/PrivateDAO and https://seekertracker.com/dapps/com.pdaowallet
 Official Owner / Operator: Fahd Kotb / Eslam Kotb (X-PACT)
 Website: https://privatedao.org
 PDAO Wallet (separate project): https://pdaowallet.com/
-GitHub: https://github.com/X-PACT/PrivateDAO
+GitHub: https://github.com/x-pact-pro/PrivateDAO
 Colosseum: https://arena.colosseum.org/projects/explore/praivatedao
 Superteam: https://superteam.fun/earn/t/Private-dao-1
 X: https://x.com/privateDAOOS
@@ -62,7 +66,7 @@ Payment Gate: https://privatedao.org/payment-gate/
 Proof Workflows: https://privatedao.org/proof-workflows/
 Blind Policy Verification: https://privatedao.org/proof-workflows/blind-policy/
 Record Verification: https://privatedao.org/products/record-verification/
-Agent Marketplace: https://agents.privatedao.org/
+Agent Marketplace: https://agents.pdaowallet.com/
 Blind Policy Product Status: https://privatedao.org/api/proof-workflows/blind-policy/status
 Blind Policy Product Prove API: https://privatedao.org/api/proof-workflows/blind-policy/prove
 Blind Policy Product Verify API: https://privatedao.org/api/proof-workflows/blind-policy/verify
@@ -95,7 +99,7 @@ Privacy Claims: https://api.privatedao.org/api/v1/privacy-execution-claims
 Provider Status: https://api.privatedao.org/api/v1/provider-integrations/status
 
 Important:
-This is not a concept-only project. PrivateDAO has a live website, customer-facing product routes, proof workflow demos, public verification pages, commercial pricing, pilot intake, runtime proof endpoints, and AI-readable evidence manifests. The implementation repository is access-controlled; public product and evidence surfaces are published on the official website.
+This is not a concept-only project. PrivateDAO has a live website, customer-facing product routes, proof workflow demos, public verification pages, commercial pricing, pilot intake, runtime proof endpoints, and AI-readable evidence manifests. The project repository is public; public product and evidence surfaces are published on the official website.
 
 ## Ownership And Rights Notice
 
@@ -103,7 +107,7 @@ PrivateDAO, the service matrix, privacy execution claims, private-room workflows
 
 Official sources for ownership and authorship continuity:
 
-- GitHub repository: https://github.com/X-PACT/PrivateDAO
+- GitHub repository: https://github.com/x-pact-pro/PrivateDAO
 - Ownership manifest: https://privatedao.org/ownership.json
 - Rights notice: https://privatedao.org/rights.txt
 - Legal notice: https://privatedao.org/legal/

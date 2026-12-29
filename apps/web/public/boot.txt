@@ -1,11 +1,14 @@
 PrivateDAO machine-readable entry point
 
+PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.
+PDAO Wallet token utility and whitepaper: https://pdaowallet.com/pdao-wallet-whitepaper.html
+
 Identity: PrivateDAO
 Location: Warsaw, Poland
 Positioning: Private decisions. Verifiable outcomes.
 Website: https://privatedao.org/
-Agent Exchange: https://agents.privatedao.org/
-MCP endpoint: https://agents.privatedao.org/mcp
+Agent Exchange: https://agents.pdaowallet.com/
+MCP endpoint: https://agents.pdaowallet.com/mcp
 MCP transport: streamable-http
 
 Start here:

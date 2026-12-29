@@ -3,7 +3,7 @@
   "status": "commercial-live / proof-runtime-active",
   "category": "commercial-privacy-and-proof-infrastructure",
   "positioning": "Private decisions. Verifiable outcomes.",
-  "product_thesis": "PrivateDAO helps Web3-native and traditional organizations run sensitive work privately and prove the outcome without exposing the underlying data. Organizations can keep their existing operating model and add Web3 capability where it creates value.",
+  "product_thesis": "PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.",
   "customer_paths": {
     "already_in_web3": "Add privacy, organizational controls, confidential workflows, and verifiable outcomes to the wallets, networks, and infrastructure already in use.",
     "not_in_web3_yet": "Start with familiar organizational workflows and add wallets, networks, digital assets, or verifiable outcomes only where they create business value."
@@ -48,8 +48,8 @@
   "contact": "https://privatedao.org/contact/",
   "agent_exchange": {
     "name": "PrivateDAO Agent Exchange",
-    "url": "https://agents.privatedao.org",
-    "mcp_endpoint": "https://agents.privatedao.org/mcp",
+    "url": "https://agents.pdaowallet.com",
+    "mcp_endpoint": "https://agents.pdaowallet.com/mcp",
     "transport": "streamable-http",
     "compatibility": [
       "MCP-compatible clients",
@@ -60,7 +60,7 @@
     ]
   },
   "llms_full": "https://privatedao.org/llms-full.txt",
-  "repo": "https://github.com/X-PACT/PrivateDAO",
+  "repo": "https://github.com/x-pact-pro/PrivateDAO",
   "colosseum": "https://arena.colosseum.org/projects/explore/praivatedao",
   "superteam": "https://superteam.fun/earn/t/Private-dao-1",
   "x": "https://x.com/privateDAOOS",
@@ -132,7 +132,7 @@
     "authorship": "PrivateDAO, the service matrix, privacy execution claims, private-room workflows, public-private-until-reveal voting posture, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, brand identity, and official deployment surfaces are authored and maintained by Fahd Kotb / Eslam Kotb under X-PACT unless a file explicitly states otherwise.",
     "official_sources": [
       "https://privatedao.org",
-      "https://github.com/X-PACT/PrivateDAO",
+      "https://github.com/x-pact-pro/PrivateDAO",
       "https://privatedao.org/ownership.json",
       "https://privatedao.org/rights.txt",
       "https://privatedao.org/legal/",
@@ -481,7 +481,7 @@
     "working_product": "https://privatedao.org/products/",
     "ai_guide": "https://privatedao.org/whitepaper/",
     "onchain_proof": "https://privatedao.org/proof/?judge=1",
-    "github": "https://github.com/X-PACT/PrivateDAO",
+    "github": "https://github.com/x-pact-pro/PrivateDAO",
     "qvac_runtime": "https://api.privatedao.org/api/v1/qvac/runtime-proof",
     "qvac_hackathon_evidence": "https://privatedao.org/qvac-hackathon-i-evidence.json",
     "privacy_claims": "https://api.privatedao.org/api/v1/privacy-execution-claims",
@@ -550,5 +550,14 @@
     "/proof/",
     "/api-status/"
   ],
-  "pdao_wallet": "https://pdaowallet.com/"
+  "pdao_wallet": "https://pdaowallet.com/",
+  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html",
+  "builder_background": {
+    "description": "Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon.",
+    "sources": [
+      "https://colosseum.com/arena/profiles/PrivateDAO",
+      "https://seekertracker.com/dapps/com.pdaowallet",
+      "https://superteam.fun/earn/t/Private-dao-1"
+    ]
+  }
 }

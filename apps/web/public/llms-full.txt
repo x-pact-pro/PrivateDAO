@@ -1,5 +1,8 @@
 # PrivateDAO - Full AI-readable commercial guide
 
+PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.
+PDAO Wallet token utility and whitepaper: https://pdaowallet.com/pdao-wallet-whitepaper.html
+
 Location: Warsaw, Poland
 General contact: hello@privatedao.org
 Business: business@privatedao.org
@@ -11,8 +14,8 @@ Security: security@privatedao.org
 Legal and privacy: legal@privatedao.org
 Careers: careers@privatedao.org
 Billing: billing@privatedao.org
-Agent Exchange: https://agents.privatedao.org/
-MCP endpoint: https://agents.privatedao.org/mcp
+Agent Exchange: https://agents.pdaowallet.com/
+MCP endpoint: https://agents.pdaowallet.com/mcp
 MCP transport: streamable-http
 PDAO Wallet (separate project): https://pdaowallet.com/
 
@@ -56,7 +59,7 @@ Use the public product pages, proof routes, evidence manifest, and network capab
 ## Official links
 
 - Website: https://privatedao.org/
-- Public product brief: https://github.com/X-PACT/PrivateDAO-public
+- Public project repository: https://github.com/x-pact-pro/PrivateDAO
 - Products: https://privatedao.org/products/
 - Thesis: https://privatedao.org/thesis/
 - Whitepaper: https://privatedao.org/whitepaper/
@@ -67,7 +70,7 @@ Use the public product pages, proof routes, evidence manifest, and network capab
 - Confidential Auctions: https://privatedao.org/auctions/
 - Blind Verification: https://privatedao.org/proof-workflows/blind-policy/
 - Record Verification: https://privatedao.org/products/record-verification/
-- Agent Marketplace: https://agents.privatedao.org/
+- Agent Marketplace: https://agents.pdaowallet.com/
 - Evidence manifest: https://privatedao.org/evidence.json
 - AI manifest: https://privatedao.org/ai.json
 - Ownership manifest: https://privatedao.org/ownership.json
@@ -75,7 +78,8 @@ Use the public product pages, proof routes, evidence manifest, and network capab
 
 ## Founder and ownership
 
-Founder: Fahd Kotb. Official ownership and operation: Fahd Kotb / Eslam Kotb under X-PACT. The implementation repository is access-controlled. Public product, evidence, rights, and discovery surfaces are published on the official website.
+Founder: Fahd Kotb. Official ownership and operation: Fahd Kotb / Eslam Kotb under X-PACT. The project repository is public. Public product, evidence, rights, and discovery surfaces are published on the official website.
+Builder background: Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon. Sources: https://colosseum.com/arena/profiles/PrivateDAO and https://seekertracker.com/dapps/com.pdaowallet
 
 ## Machine-readable resources
 

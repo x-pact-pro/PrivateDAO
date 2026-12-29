@@ -43,11 +43,11 @@
     },
     {
       "name": "Agent Exchange",
-      "url": "https://agents.privatedao.org/"
+      "url": "https://agents.pdaowallet.com/"
     }
   ],
   "agent_exchange": {
-    "mcp": "https://agents.privatedao.org/mcp",
+    "mcp": "https://agents.pdaowallet.com/mcp",
     "transport": "streamable-http",
     "status": "Use the live endpoint and service catalog for current capabilities."
   },
@@ -56,5 +56,7 @@
     "Network and payment capability claims are evidence-gated.",
     "Public verification does not publish the private source record."
   ],
-  "pdao_wallet": "https://pdaowallet.com/"
+  "pdao_wallet": "https://pdaowallet.com/",
+  "product_thesis": "PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.",
+  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html"
 }
