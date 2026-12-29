@@ -327,8 +327,9 @@ gates.
 
 The public site is the commercial surface; this repository is the
 implementation, evidence, and review surface. For route continuity, historical
-links stay alive as bridges only where the route inventory maps them to a
-current page; the retired `/token/` route returns 410 and is not a bridge.
+links stay alive as bridges to the consolidated commercial surfaces only
+when the route inventory maps them to a current page. The retired `/token/`
+route returns 410 and is not a bridge.
 PrivateDAO Testnet governance and engineering evidence belong to this project
 and do not describe the separate PDAO Wallet token, its Mainnet utility, or its
 treasury model. Use the PDAO Wallet links above for current wallet and token
