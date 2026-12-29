@@ -330,9 +330,8 @@ implementation, evidence, and review surface. For route continuity, historical l
 PrivateDAO Testnet governance and engineering evidence belong to this project
 and do not describe the separate PDAO Wallet token, its Mainnet utility, or its
 treasury model. Use the PDAO Wallet links above for current wallet and token
-information. The current PrivateDAO evidence record signs from a Solana Testnet
-wallet and must not be read as Mainnet execution or as a claim that every
-network is write-enabled.
+information. The current PrivateDAO evidence record signs from a Solana Testnet wallet;
+it is not Mainnet execution and does not claim every network is write-enabled.
 
 ## Review and Colosseum access
 
