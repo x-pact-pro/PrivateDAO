@@ -28,8 +28,7 @@ const informationLinks = [
 ] as const;
 
 function LinkCard({ label, description, href }: { label: string; description: string; href: string }) {
-  return (
-      const content = (
+  const content = (
     <>
       <span>
         <span className="block font-semibold text-[#10233f]">{label}</span>
@@ -39,6 +38,7 @@ function LinkCard({ label, description, href }: { label: string; description: st
     </>
   );
   const className = "group flex min-h-24 items-start justify-between gap-4 rounded-2xl border border-[#d9e4f1] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#1769e8] hover:shadow-[0_12px_30px_rgba(23,105,232,0.1)]";
+
   return href.startsWith("https://") ? (
     <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{content}</a>
   ) : (
