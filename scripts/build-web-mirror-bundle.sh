@@ -64,6 +64,18 @@ if [[ -d "$WEB_DIR/.next/static" ]]; then
   cp -R "$WEB_DIR/.next/static"/. "$WEB_DIR/out/_next/static"/
 fi
 
+# Static export bypasses Next proxy() and would otherwise ship page HTML behind
+# routes that the live edge correctly retires. Keep those old payloads out of
+# both the canonical root mirror and the GitHub Pages handoff bundle.
+for retired_route in \
+  viewer \
+  wallet \
+  documents/browser-wallet-runtime \
+  documents/token-architecture \
+  documents/pdao-token-surface; do
+  rm -rf "$WEB_DIR/out/$retired_route"
+done
+
 cp -R "$WEB_DIR/out" "$TARGET_DIR"
 touch "$TARGET_DIR/.nojekyll"
 

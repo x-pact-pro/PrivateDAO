@@ -116,7 +116,7 @@ jobs:
         run: |
           mkdir -p dist/release
           git archive --format=tar.gz --prefix=PrivateDAO/ HEAD \
-            package.json package-lock.json tsconfig.json tsconfig.runtime.json \
+            package.json package-lock.json tsconfig.json \
             scripts apps/web/src/lib docs migrations zk idl \
             deploy/primary-host/docker-compose.yml \
             deploy/primary-host/read-node.Dockerfile \
