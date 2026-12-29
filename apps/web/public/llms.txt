@@ -41,7 +41,7 @@ Builder background: Fahd Kotb describes building Confidential Payroll with Zama 
 Official Owner / Operator: Fahd Kotb / Eslam Kotb (X-PACT)
 Website: https://privatedao.org
 PDAO Wallet (separate project): https://pdaowallet.com/
-GitHub: https://github.com/X-PACT/PrivateDAO
+GitHub: https://github.com/x-pact-pro/PrivateDAO
 Colosseum: https://arena.colosseum.org/projects/explore/praivatedao
 Superteam: https://superteam.fun/earn/t/Private-dao-1
 X: https://x.com/privateDAOOS
@@ -99,7 +99,7 @@ Privacy Claims: https://api.privatedao.org/api/v1/privacy-execution-claims
 Provider Status: https://api.privatedao.org/api/v1/provider-integrations/status
 
 Important:
-This is not a concept-only project. PrivateDAO has a live website, customer-facing product routes, proof workflow demos, public verification pages, commercial pricing, pilot intake, runtime proof endpoints, and AI-readable evidence manifests. The implementation repository is access-controlled; public product and evidence surfaces are published on the official website.
+This is not a concept-only project. PrivateDAO has a live website, customer-facing product routes, proof workflow demos, public verification pages, commercial pricing, pilot intake, runtime proof endpoints, and AI-readable evidence manifests. The project repository is public; public product and evidence surfaces are published on the official website.
 
 ## Ownership And Rights Notice
 
@@ -107,7 +107,7 @@ PrivateDAO, the service matrix, privacy execution claims, private-room workflows
 
 Official sources for ownership and authorship continuity:
 
-- GitHub repository: https://github.com/X-PACT/PrivateDAO
+- GitHub repository: https://github.com/x-pact-pro/PrivateDAO
 - Ownership manifest: https://privatedao.org/ownership.json
 - Rights notice: https://privatedao.org/rights.txt
 - Legal notice: https://privatedao.org/legal/

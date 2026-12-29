@@ -60,7 +60,7 @@
     ]
   },
   "llms_full": "https://privatedao.org/llms-full.txt",
-  "repo": "https://github.com/X-PACT/PrivateDAO",
+  "repo": "https://github.com/x-pact-pro/PrivateDAO",
   "colosseum": "https://arena.colosseum.org/projects/explore/praivatedao",
   "superteam": "https://superteam.fun/earn/t/Private-dao-1",
   "x": "https://x.com/privateDAOOS",
@@ -132,7 +132,7 @@
     "authorship": "PrivateDAO, the service matrix, privacy execution claims, private-room workflows, public-private-until-reveal voting posture, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, brand identity, and official deployment surfaces are authored and maintained by Fahd Kotb / Eslam Kotb under X-PACT unless a file explicitly states otherwise.",
     "official_sources": [
       "https://privatedao.org",
-      "https://github.com/X-PACT/PrivateDAO",
+      "https://github.com/x-pact-pro/PrivateDAO",
       "https://privatedao.org/ownership.json",
       "https://privatedao.org/rights.txt",
       "https://privatedao.org/legal/",
@@ -481,7 +481,7 @@
     "working_product": "https://privatedao.org/products/",
     "ai_guide": "https://privatedao.org/whitepaper/",
     "onchain_proof": "https://privatedao.org/proof/?judge=1",
-    "github": "https://github.com/X-PACT/PrivateDAO",
+    "github": "https://github.com/x-pact-pro/PrivateDAO",
     "qvac_runtime": "https://api.privatedao.org/api/v1/qvac/runtime-proof",
     "qvac_hackathon_evidence": "https://privatedao.org/qvac-hackathon-i-evidence.json",
     "privacy_claims": "https://api.privatedao.org/api/v1/privacy-execution-claims",
