@@ -1,5 +1,4 @@
 import fs from "fs";
-import http from "http";
 import path from "path";
 
 import { chromium, type Browser } from "playwright-core";
@@ -42,75 +41,22 @@ function findChrome(): string {
   return chrome;
 }
 
-function createStaticServer() {
-  return http.createServer((req, res) => {
-    try {
-      const url = new URL(req.url || "/", "http://127.0.0.1");
-      const normalizedPath =
-        url.pathname === "/"
-          ? "/index.html"
-          : url.pathname === "/PrivateDAO/" || url.pathname === "/PrivateDAO"
-            ? "/index.html"
-            : url.pathname.startsWith("/PrivateDAO/")
-              ? url.pathname.slice("/PrivateDAO".length)
-              : url.pathname;
-      const requestedPath = decodeURIComponent(normalizedPath);
-      const candidatePath = path.resolve(SURFACE_DIR, `.${requestedPath}`);
-      const resolvedPath =
-        fs.existsSync(candidatePath) && fs.statSync(candidatePath).isDirectory()
-          ? path.join(candidatePath, "index.html")
-          : candidatePath;
-
-      if (!resolvedPath.startsWith(`${SURFACE_DIR}${path.sep}`) && resolvedPath !== SURFACE_DIR) {
-        res.writeHead(403);
-        res.end("Forbidden");
-        return;
-      }
-
-      if (!fs.existsSync(resolvedPath) || fs.statSync(resolvedPath).isDirectory()) {
-        res.writeHead(404);
-        res.end("Not found");
-        return;
-      }
-
-      const ext = path.extname(resolvedPath);
-      res.writeHead(200, { "content-type": CONTENT_TYPES[ext] || "application/octet-stream" });
-      fs.createReadStream(resolvedPath).pipe(res);
-    } catch (error) {
-      res.writeHead(500);
-      res.end("Internal test server error.");
-    }
-  });
-}
-
-function listen(server: http.Server): Promise<number> {
-  return new Promise((resolve, reject) => {
-    server.once("error", reject);
-    server.listen(0, "127.0.0.1", () => {
-      const address = server.address();
-      if (!address || typeof address === "string") {
-        reject(new Error("Unable to resolve wallet-surface server port."));
-        return;
-      }
-      resolve(address.port);
-    });
-  });
-}
-
-function close(server: http.Server): Promise<void> {
-  return new Promise((resolve, reject) => {
-    server.close((error) => (error ? reject(error) : resolve()));
-  });
-}
-
 async function main() {
+  if (!REMOTE_SURFACE_URL) {
+    const walletHandoffPage = path.join(SURFACE_DIR, "wallet", "index.html");
+    if (!fs.existsSync(walletHandoffPage)) {
+      throw new Error("Static wallet handoff page is missing.");
+    }
+    const html = fs.readFileSync(walletHandoffPage, "utf8");
+    if (!html.includes("https://pdaowallet.com/") || !/http-equiv=["']?refresh/i.test(html)) {
+      throw new Error("Static wallet route must redirect visitors to https://pdaowallet.com/.");
+    }
+    console.log("PDAO Wallet handoff verification: PASS");
+    return;
+  }
+
   const chrome = findChrome();
-  const server = REMOTE_SURFACE_URL ? undefined : createStaticServer();
-  const port = server ? await listen(server) : undefined;
-  // The brand home is intentionally wallet-free. Verify the dedicated
-  // wallet-first product route instead of waiting for a control that cannot
-  // exist on the home page.
-  const url = REMOTE_SURFACE_URL || `http://127.0.0.1:${port}/wallet/`;
+  const url = REMOTE_SURFACE_URL;
   let browser: Browser | undefined;
 
   try {
