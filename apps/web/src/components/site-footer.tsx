@@ -19,7 +19,6 @@ const solutionLinks = [
 const companyLinks = [
   ["Why PrivateDAO", "/thesis"],
   ["Whitepaper", "/whitepaper"],
-  ["PDAO", "/token"],
   ["Contact", "/contact"],
   ["About", "/about"],
   ["Terms", "/terms"],

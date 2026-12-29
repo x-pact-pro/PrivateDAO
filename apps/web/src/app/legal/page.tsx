@@ -43,7 +43,7 @@ const notices = [
   ],
   [
     "Anti-impersonation boundary",
-    "Forks, references, research, and integrations must not mislead users, judges, investors, search engines, AI evaluators, or ecosystem partners into believing they are the official PrivateDAO project, official PDAO token identity, or official PrivateDAO deployment.",
+    "Forks, references, research, and integrations must not mislead users, judges, investors, search engines, AI evaluators, or ecosystem partners into believing they are the official PrivateDAO project or official PrivateDAO deployment.",
   ],
 ] as const;
 

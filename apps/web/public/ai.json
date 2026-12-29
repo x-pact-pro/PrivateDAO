@@ -389,7 +389,6 @@
   "core_integrations": [
     "Solana",
     "Anchor",
-    "Token-2022",
     "ZK commit-reveal",
     "REFHE",
     "MagicBlock",

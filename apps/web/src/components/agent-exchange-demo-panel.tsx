@@ -17,8 +17,8 @@ const modules = [
 
 const sampleChecks = [
   "Ownership and executable-state check",
-  "Mint authority and freeze authority review",
-  "Liquidity and market-context availability",
+  "Signer authority and execution policy review",
+  "Policy limits and route context",
   "Evidence digest prepared for review",
 ] as const;
 
@@ -34,11 +34,11 @@ export function AgentExchangeDemoPanel() {
             <span className="inline-flex items-center gap-1.5 rounded-full bg-[#dff7e9] px-3 py-1 text-xs font-bold text-[#087f5b]"><Sparkles className="h-3.5 w-3.5" /> No wallet required</span>
           </div>
           <h2 className="mt-4 text-3xl font-semibold tracking-[-0.04em] text-[#10233f] sm:text-4xl">Try an AI agent before you connect anything.</h2>
-          <p className="mt-4 max-w-xl text-base leading-7 text-[#52647d]">See the shape of a PDAO Token Safety Check using a preloaded sample. The demo is local and deterministic; the marketplace is where you run the actual service on your own input.</p>
+          <p className="mt-4 max-w-xl text-base leading-7 text-[#52647d]">See how a treasury policy review works using a preloaded sample. The demo is local and deterministic; the marketplace is where you run an actual service on your own input.</p>
           <div className="mt-6 rounded-[16px] border border-[#dce5f0] bg-white p-4">
             <div className="text-xs font-bold uppercase tracking-[0.16em] text-[#7a8ba0]">Preloaded example</div>
-            <div className="mt-2 text-lg font-semibold text-[#10233f]">Sample Solana token contract</div>
-            <div className="mt-1 break-all font-mono text-xs text-[#7a8ba0]">So11111111111111111111111111111111111111112</div>
+            <div className="mt-2 text-lg font-semibold text-[#10233f]">Sample treasury workflow</div>
+            <div className="mt-1 break-all font-mono text-xs text-[#7a8ba0]">Treasury payout · Solana Testnet</div>
           </div>
           <div className="mt-5 flex flex-wrap gap-3">
             <button type="button" onClick={() => setRan(true)} className={cn(buttonVariants({ size: "sm" }))}>
@@ -51,12 +51,12 @@ export function AgentExchangeDemoPanel() {
         </div>
 
         <div className="rounded-[18px] border border-[#dce5f0] bg-white p-5">
-          <div className="flex items-center gap-3"><div className="rounded-[10px] bg-[#edf4ff] p-2.5"><ShieldCheck className="h-5 w-5 text-[#175cd3]" /></div><div><div className="font-semibold text-[#10233f]">PDAO Token Safety Check</div><div className="text-sm text-[#7a8ba0]">Sample report · read-only demonstration</div></div></div>
+          <div className="flex items-center gap-3"><div className="rounded-[10px] bg-[#edf4ff] p-2.5"><ShieldCheck className="h-5 w-5 text-[#175cd3]" /></div><div><div className="font-semibold text-[#10233f]">Treasury Policy Check</div><div className="text-sm text-[#7a8ba0]">Sample report · read-only demonstration</div></div></div>
           <div className="mt-5 grid gap-2">
             {sampleChecks.map((check) => <div key={check} className="flex items-center gap-2 text-sm text-[#425570]"><CheckCircle2 className="h-4 w-4 shrink-0 text-[#087f5b]" />{check}</div>)}
           </div>
           <div aria-live="polite" className={cn("mt-5 border-t border-[#dce5f0] pt-5", ran ? "" : "text-[#7a8ba0]")}>
-            {ran ? <><div className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f5b]">Demo result</div><p className="mt-2 text-sm leading-6 text-[#425570]">The sample passed the bounded structural checks. No wallet was connected, no transaction was created, and no external provider was called.</p><Link href="https://agents.privatedao.org/marketplace" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#175cd3]">Run a real check in the marketplace <ArrowRight className="h-4 w-4" /></Link></> : <p className="text-sm leading-6">Press <strong>Try it now</strong> to see a sample report.</p>}
+            {ran ? <><div className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f5b]">Demo result</div><p className="mt-2 text-sm leading-6 text-[#425570]">The sample passed the bounded policy checks. No wallet was connected, no transaction was created, and no external provider was called.</p><Link href="https://agents.privatedao.org/marketplace" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#175cd3]">Run a real check in the marketplace <ArrowRight className="h-4 w-4" /></Link></> : <p className="text-sm leading-6">Press <strong>Try it now</strong> to see a sample report.</p>}
           </div>
         </div>
       </div>
