@@ -19,15 +19,10 @@ export type TrackTechnicalFit = {
 
 const coreIdentity = [
   { label: "Program ID", value: "EP9xE8MJZ6FfyEwLqns6HDdUZBknEa7WGYs1Jzsecuva" },
-  { label: "Verification Wallet", value: "4Mm5YTRbJuyA8NcWM85wTnx6ZQMXNph2DSnzCCKLhsMD" },
-  { label: "Governance Mint", value: "DFYvBdivHCe4bSErgCiKm2RhwGEcZYbBPFQzLNr37Bie" },
-  { label: "Token Program", value: "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb" },
 ];
 
 const defaultRoutes: TechnicalEvidenceRoute[] = [
   { label: "Core integrations", href: "/documents/frontier-integrations" },
-  { label: "PDAO attestation", href: "/viewer/pdao-attestation.generated" },
-  { label: "Wallet matrix", href: "/viewer/wallet-compatibility-matrix.generated" },
   { label: "Canonical judge route", href: "/judge" },
   { label: "Legacy proof mode", href: "/proof/?judge=1" },
 ];
