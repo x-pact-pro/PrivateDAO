@@ -551,7 +551,7 @@
     "/api-status/"
   ],
   "pdao_wallet": "https://pdaowallet.com/",
-  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html",
+  "project_separation": "PDAO Wallet is a separate product from PrivateDAO. Use pdaowallet.com for PDAO Wallet information; privatedao.org describes PrivateDAO's blockchain-agnostic Web2-to-Web3 thesis.",
   "builder_background": {
     "description": "Fahd Kotb describes building Confidential Payroll with Zama FHE on his Colosseum profile. His Seeker listing credits him with first place in the Superteam Poland Rebuild Backend competition and third place in the Superteam UAE Frontier Hackathon.",
     "sources": [
