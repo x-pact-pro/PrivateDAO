@@ -15,8 +15,8 @@ Legal and privacy: legal@privatedao.org
 Careers: careers@privatedao.org
 Billing: billing@privatedao.org
 
-Agent Exchange: https://agents.pdaowallet.com/
-Agent Exchange MCP: https://agents.pdaowallet.com/mcp
+Agent Exchange: https://agents.privatedao.org/
+Agent Exchange MCP: https://agents.privatedao.org/mcp
 MCP transport: streamable-http
 
 PrivateDAO is compatible with standard MCP clients. This does not imply an official partnership, directory listing, endorsement, or approval by any client provider.
@@ -62,7 +62,7 @@ Payment Gate: https://privatedao.org/payment-gate/
 Proof Workflows: https://privatedao.org/proof-workflows/
 Blind Policy Verification: https://privatedao.org/proof-workflows/blind-policy/
 Record Verification: https://privatedao.org/products/record-verification/
-Agent Marketplace: https://agents.pdaowallet.com/
+Agent Marketplace: https://agents.privatedao.org/
 Blind Policy Product Status: https://privatedao.org/api/proof-workflows/blind-policy/status
 Blind Policy Product Prove API: https://privatedao.org/api/proof-workflows/blind-policy/prove
 Blind Policy Product Verify API: https://privatedao.org/api/proof-workflows/blind-policy/verify
