@@ -82,8 +82,8 @@ const retiredPdaoTokenViewerSlugs = new Set([
 
 export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname.replace(/\/+$/, "") || "/";
-  if (pathname === "/wallet") return NextResponse.redirect("https://pdaowallet.com/", 308);
-  if (pathname.startsWith("/viewer/") && retiredPdaoTokenViewerSlugs.has(pathname.slice("/viewer/".length))) return new NextResponse(null, { status: 410 });
+  if (pathname === "/wallet" || pathname.startsWith("/wallet/")) return NextResponse.redirect("https://pdaowallet.com/", 308);
+  if ((pathname.startsWith("/viewer/") || pathname.startsWith("/documents/")) && retiredPdaoTokenViewerSlugs.has(pathname.slice(pathname.lastIndexOf("/") + 1))) return new NextResponse(null, { status: 410 });
   if (pathname === "/token" || pathname.startsWith("/token/") || pathname === "/token.json" || pathname === "/assets/pdao-token.json" || pathname === "/documents/token-architecture" || pathname.startsWith("/documents/token-architecture/") || pathname === "/documents/pdao-token-surface" || pathname.startsWith("/documents/pdao-token-surface/")) return new NextResponse(null, { status: 410 });
   const destination = legacyRedirects[pathname];
   if (destination) {
