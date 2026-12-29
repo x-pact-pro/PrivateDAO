@@ -148,10 +148,6 @@ export function ActionReviewModal({
             <div className="mt-2 text-sm font-medium text-white">{summaryAmountOrAsset}</div>
           </div>
           <div className="rounded-3xl border border-white/8 bg-white/4 p-4">
-            <div className="text-[11px] uppercase tracking-[0.28em] text-white/40">Governance mint</div>
-            <div className="mt-2 break-all text-sm font-medium text-white">{summary.governanceMint}</div>
-          </div>
-          <div className="rounded-3xl border border-white/8 bg-white/4 p-4">
             <div className="text-[11px] uppercase tracking-[0.28em] text-white/40">Timelock / gate</div>
             <div className="mt-2 text-sm font-medium text-white">{summaryTimelock}</div>
           </div>
@@ -171,7 +167,6 @@ export function ActionReviewModal({
         <div className="mt-4 flex flex-wrap gap-3">
           <Badge variant="cyan">{summary.instructionName}</Badge>
           <Badge variant="success">Program {summary.programId.slice(0, 8)}…</Badge>
-          <Badge variant="violet">Token {summary.governanceTokenProgram.slice(0, 8)}…</Badge>
         </div>
 
         <div className="mt-6 rounded-3xl border border-cyan-300/16 bg-cyan-300/[0.08] p-5">
