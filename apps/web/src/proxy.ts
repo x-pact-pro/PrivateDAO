@@ -62,28 +62,45 @@ const legacyRedirects: Record<string, string> = {
 const retiredPdaoTokenViewerSlugs = new Set([
   "arena-frontier-submission-2026-05-23",
   "audit-packet.generated",
+  "canonical-custody-proof.generated",
+  "colosseum-submission-answers",
   "consumer-readiness",
+  "cryptographic-onchain-matrix-2026-05-25",
+  "cryptographic-posture",
   "current-network-state-2026-05-24",
+  "custody-ceremony-operator-checklist-2026-04-29",
   "devnet-canary.generated",
+  "devnet-rehearsal-multisig",
   "devnet-release-manifest",
   "engineering-proof-ledger-2026-06-11",
+  "final-closure-workplan-2026-04-19",
+  "frontier-track-closure-matrix-2026-05-25",
   "futardio-launch-ip-details-2026-05-28",
+  "integration-reports-index-2026-06-11",
   "investor-pitch-deck",
+  "launch-trust-packet.generated",
   "mainnet-acceptance-matrix.generated",
   "mainnet-external-closure-packet",
   "mainnet-readiness.generated",
+  "multisig-setup-intake",
   "operation-ledger.generated",
   "pdao-token",
+  "reform-backlog-protocol-2026",
+  "security-audit-remediation-2026-04-08",
   "security-review",
   "site-execution-route-inventory-2026-05-27",
+  "squads-devnet-multisig-ceremony",
   "token",
+  "treasury-asset-oracle-engineering-report-2026-06-11",
   "verification-gates",
 ]);
 
 export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname.replace(/\/+$/, "") || "/";
   if (pathname === "/wallet" || pathname.startsWith("/wallet/")) return NextResponse.redirect("https://pdaowallet.com/", 308);
-  if ((pathname.startsWith("/viewer/") || pathname.startsWith("/documents/")) && retiredPdaoTokenViewerSlugs.has(pathname.slice(pathname.lastIndexOf("/") + 1))) return new NextResponse(null, { status: 410 });
+  if (pathname === "/viewer") return new NextResponse(null, { status: 410 });
+  const historicalViewerPath = pathname.match(/^\/(?:viewer|documents)\/(.+)$/)?.[1];
+  if (historicalViewerPath && retiredPdaoTokenViewerSlugs.has(historicalViewerPath)) return new NextResponse(null, { status: 410 });
   if (pathname === "/token" || pathname.startsWith("/token/") || pathname === "/token.json" || pathname === "/assets/pdao-token.json" || pathname === "/documents/token-architecture" || pathname.startsWith("/documents/token-architecture/") || pathname === "/documents/pdao-token-surface" || pathname.startsWith("/documents/pdao-token-surface/")) return new NextResponse(null, { status: 410 });
   const destination = legacyRedirects[pathname];
   if (destination) {
