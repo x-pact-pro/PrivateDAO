@@ -218,15 +218,7 @@ export const achievements = [
   },
 ];
 
-export const VERIFIED_PDAO_HOLDERS_URL = "https://telegram.me/collablandbot?start=VFBDI1RFTCNDT01NIy0xMDAzOTg4OTE3NjYx";
-
 export const communityLinks = [
-  {
-    title: "Verified PDAO holders",
-    href: VERIFIED_PDAO_HOLDERS_URL,
-    summary: "Private community for verified PDAO holders: early access, updates, proposals, feedback, and discussion.",
-    cta: "Join private community",
-  },
   {
     title: "YouTube",
     href: "https://www.youtube.com/@privatedao",
