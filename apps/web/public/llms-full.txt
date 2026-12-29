@@ -1,7 +1,7 @@
 # PrivateDAO - Full AI-readable commercial guide
 
 PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.
-PDAO Wallet token utility and whitepaper: https://pdaowallet.com/pdao-wallet-whitepaper.html
+PDAO Wallet is a separate product. Its current product information is published at https://pdaowallet.com/.
 
 Location: Warsaw, Poland
 General contact: hello@privatedao.org

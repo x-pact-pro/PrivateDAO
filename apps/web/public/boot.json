@@ -26,5 +26,5 @@
   },
   "claims_policy": "Use current public evidence and live service catalogs. Do not infer partnership, certification, or mainnet status.",
   "product_thesis": "PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.",
-  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html"
+  "project_separation": "PDAO Wallet is a separate product from PrivateDAO. Use pdaowallet.com for PDAO Wallet information; privatedao.org describes PrivateDAO's blockchain-agnostic Web2-to-Web3 thesis."
 }

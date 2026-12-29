@@ -1,7 +1,7 @@
 # PrivateDAO
 
 PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.
-PDAO Wallet token utility and whitepaper: https://pdaowallet.com/pdao-wallet-whitepaper.html
+PDAO Wallet is a separate product. Its current product information is published at https://pdaowallet.com/.
 
 Location: Warsaw, Poland
 General contact: hello@privatedao.org
@@ -45,10 +45,6 @@ GitHub: https://github.com/x-pact-pro/PrivateDAO
 Colosseum: https://arena.colosseum.org/projects/explore/praivatedao
 Superteam: https://superteam.fun/earn/t/Private-dao-1
 X: https://x.com/privateDAOOS
-Telegram: https://t.me/privateDAOOS
-Discord: https://discord.gg/dpD5c7Gfcc
-Telegram current community: https://t.me/PrivateDAOO
-Discord current community: https://discord.gg/PRcD9nFeVf
 Product Overview: https://privatedao.org/products/
 Demo Link: https://privatedao.org/try/
 Investors: https://privatedao.org/investors/
@@ -378,10 +374,6 @@ PrivateDAO uses Colosseum sponsor resources as modular product lanes, not as hom
 - Colosseum: https://arena.colosseum.org/projects/explore/praivatedao
 - Superteam: https://superteam.fun/earn/t/Private-dao-1
 - X: https://x.com/privateDAOOS
-- Telegram: https://t.me/privateDAOOS
-- Discord: https://discord.gg/dpD5c7Gfcc
-- Telegram current community: https://t.me/PrivateDAOO
-- Discord current community: https://discord.gg/PRcD9nFeVf
 
 ## Live API Surfaces
 
