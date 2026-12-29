@@ -379,7 +379,7 @@
     "@aws-sdk/client-bedrock-runtime": "^3.1106.0",
     "@aws-sdk/client-kms": "3.1106.0",
     "@aws-sdk/client-secrets-manager": "^3.1106.0",
-    "@azure/identity": "^4.13.3",
+    "@azure/identity": "^4.14.1",
     "@azure/keyvault-secrets": "^4.11.2",
     "@azure/monitor-opentelemetry": "^1.20.0",
     "@coral-xyz/anchor": "^0.32.1",
