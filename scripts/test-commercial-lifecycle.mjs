@@ -10,10 +10,6 @@ const env = {
   PRIVATE_DAO_RUNTIME_STATE_DIR: stateDir,
   PD_SOLANA_NETWORK: "mainnet",
   PD_SOLANA_TREASURY: "2BJ4ezxqV9YJXc38D9duKBkdn4su4jE1beKUHwH663sL",
-  PD_ACCEPTED_TOKEN_MINT: "9isGuumtaqvJeJeyLF44fvfskk2cv5mYsopexMBfpump",
-  PD_ACCEPTED_TOKEN_SYMBOL: "PDAO",
-  PD_ACCEPTED_TOKEN_DECIMALS: "6",
-  PD_PLAN_PROFESSIONAL_PDAO: "1000",
   PD_REQUIRED_CONFIRMATIONS: "32",
   PD_REQUIRED_COMMITMENT: "finalized",
   PD_PAYMENT_EXPIRY_MINUTES: "30",
@@ -38,15 +34,25 @@ try {
   await waitForHealth();
   const prepare = await fetch(`http://127.0.0.1:${port}/api/v1/commercial/orders/prepare`, {
     method: "POST", headers: { "content-type": "application/json" },
-    body: JSON.stringify({ organizationName: "Commercial lifecycle test", plan: "PROFESSIONAL", asset: "PDAO_SOL" }),
+    body: JSON.stringify({ organizationName: "Commercial lifecycle test", plan: "PROFESSIONAL", asset: "USDC_SOL" }),
   });
   const prepared = await prepare.json();
   assert(prepare.ok && prepared.ok, "order prepare failed");
   assert(prepared.order?.orderId?.startsWith("ord_"), "orderId was not generated");
   assert(prepared.order?.treasuryAddress === env.PD_SOLANA_TREASURY, "treasury binding mismatch");
-  assert(prepared.payment?.tokenMint === env.PD_ACCEPTED_TOKEN_MINT, "accepted token mint mismatch");
-  assert(prepared.payment?.exactAtomicAmount === "1000000000", "PDAO atomic amount mismatch");
+  assert(prepared.payment?.tokenMint === "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v", "USDC mint mismatch");
+  assert(prepared.payment?.exactAtomicAmount === "1000000000", "USDC atomic amount mismatch");
   assert(Date.parse(prepared.order.expiresAt) > Date.now(), "order expiry was not created");
+
+  const retiredAsset = await fetch(`http://127.0.0.1:${port}/api/v1/commercial/orders/prepare`, {
+    method: "POST", headers: { "content-type": "application/json" },
+    body: JSON.stringify({ organizationName: "Commercial lifecycle test", plan: "PROFESSIONAL", asset: "PDAO_SOL" }),
+  });
+  assert(!retiredAsset.ok, "retired PDAO payment asset must be rejected");
+
+  const status = await fetch(`http://127.0.0.1:${port}/api/v1/commercial/checkout/status`);
+  const statusBody = await status.json();
+  assert(!statusBody.paymentMethods?.crypto?.includes("PDAO_SOL"), "commercial status must not advertise the retired PDAO payment asset");
 
   const invalid = await fetch(`http://127.0.0.1:${port}/api/v1/commercial/orders/verify`, {
     method: "POST", headers: { "content-type": "application/json" },
@@ -54,7 +60,7 @@ try {
   });
   const invalidBody = await invalid.json();
   assert(invalid.status === 422 && invalidBody.status === "payment-not-verified", "invalid payment was not rejected");
-  console.log("Commercial lifecycle preflight: PASS (order, PDAO binding, expiry, invalid payment rejection)");
+  console.log("Commercial lifecycle preflight: PASS (USDC order, expiry, retired PDAO rejection, invalid payment rejection)");
 } finally {
   child.kill("SIGTERM");
   await new Promise((resolve) => setTimeout(resolve, 500));

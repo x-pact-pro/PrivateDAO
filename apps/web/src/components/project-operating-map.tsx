@@ -12,7 +12,7 @@ type ProjectOperatingMapProps = {
 const platformLanes = [
   {
     title: "Coordination core",
-    body: "DAO creation, proposal preparation, commit/reveal voting, wallet authorization, PDAO governance-token context, and immediate Testnet proof.",
+    body: "DAO creation, proposal preparation, commit/reveal voting, wallet authorization, policy context, and immediate Testnet proof.",
     href: "/govern",
   },
   {

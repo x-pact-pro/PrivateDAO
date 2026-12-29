@@ -98,6 +98,7 @@ const retiredPdaoTokenViewerSlugs = new Set([
 export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname.replace(/\/+$/, "") || "/";
   if (pathname === "/wallet" || pathname.startsWith("/wallet/")) return NextResponse.redirect("https://pdaowallet.com/", 308);
+  if (pathname === "/documents/browser-wallet-runtime" || pathname.startsWith("/documents/browser-wallet-runtime/")) return NextResponse.redirect("https://pdaowallet.com/", 308);
   if (pathname === "/viewer" || pathname.startsWith("/viewer/")) return new NextResponse(null, { status: 410 });
   if (pathname.startsWith("/judge/") || pathname.startsWith("/judges/")) return new NextResponse(null, { status: 410 });
   const historicalDocumentSlug = pathname.match(/^\/documents\/([^/]+)/)?.[1];

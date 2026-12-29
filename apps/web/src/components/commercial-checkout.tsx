@@ -13,7 +13,7 @@ import { createSolanaBrowserConnection, sendAndConfirmBrowserTransaction } from 
 import { getSolanaRpcEndpoint } from "@/lib/solana-network";
 
 type LicenseType = "COMMUNITY" | "PROFESSIONAL" | "ORGANIZATION" | "ENTERPRISE";
-type PaymentAsset = "USDC_SOL" | "PDAO_SOL" | "USDC_ETH" | "SOL" | "ETH" | "BTC" | "WBTC" | "ZEC" | "USDT" | "DAI";
+type PaymentAsset = "USDC_SOL" | "USDC_ETH" | "SOL" | "ETH" | "BTC" | "WBTC" | "ZEC" | "USDT" | "DAI";
 
 type CheckoutResponse = {
   ok: boolean;
@@ -74,7 +74,6 @@ const planOptions: Array<{ value: LicenseType; label: string }> = [
 
 const assetOptions: Array<{ value: PaymentAsset; label: string }> = [
   { value: "USDC_SOL", label: "USDC on Solana" },
-  { value: "PDAO_SOL", label: "PDAO on Solana" },
   { value: "SOL", label: "SOL" },
 ];
 
@@ -186,7 +185,7 @@ export function CommercialCheckout() {
 
       <div className="mt-5 grid gap-3 lg:grid-cols-3">
         {[
-          ["Crypto transfer", "PDAO, USDC, or SOL on Solana. The order verifies the exact mint, amount, treasury, memo, and finality before licensing."],
+          ["Crypto transfer", "USDC or SOL on Solana. Each order verifies the selected asset, amount, treasury, memo, and finality before licensing."],
           ["Bank transfer", "Request an invoice and bank instructions for monthly or fixed-scope pilot activation."],
           ["Enterprise procurement", "Use discovery for private deployment, SLA, support, and custom capacity."],
         ].map(([title, body]) => (

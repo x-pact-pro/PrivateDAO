@@ -94,6 +94,9 @@ jobs:
       - name: EVM foundation tests
         run: npm run test:runtime:evm-foundation
 
+      - name: Commercial order lifecycle
+        run: npm run commercial:test:lifecycle
+
       - name: Verify legacy route archive boundary
         run: npm run verify:legacy-route-archive
 
@@ -107,3 +110,28 @@ jobs:
 
       - name: Artifact freshness
         run: npm run verify:artifact-freshness
+
+      - name: Package primary-host source release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          mkdir -p dist/release
+          git archive --format=tar.gz --prefix=PrivateDAO/ HEAD \
+            package.json package-lock.json tsconfig.json tsconfig.runtime.json \
+            scripts apps/web/src/lib docs migrations zk idl \
+            deploy/primary-host/docker-compose.yml \
+            deploy/primary-host/read-node.Dockerfile \
+            deploy/primary-host/Caddyfile \
+            deploy/primary-host/.env.example \
+            > dist/release/privatedao-primary-host-source.tar.gz
+          sha256sum dist/release/privatedao-primary-host-source.tar.gz \
+            > dist/release/privatedao-primary-host-source.tar.gz.sha256
+
+      - name: Upload primary-host source release
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: privatedao-primary-host-source-${{ github.sha }}
+          path: |
+            dist/release/privatedao-primary-host-source.tar.gz
+            dist/release/privatedao-primary-host-source.tar.gz.sha256
+          retention-days: 7

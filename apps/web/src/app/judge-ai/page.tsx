@@ -27,7 +27,7 @@ const primaryLinks = [
 
 const ownership = [
   "Official project owner/operator: Fahd Kotb / Eslam Kotb under X-PACT.",
-  "PrivateDAO and PDAO are the official project and token identities for this repository and live site.",
+  "PrivateDAO is the official project and service identity for this repository and live site.",
   "The service matrix, privacy execution claims, private-room workflows, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, and official deployment surfaces are part of the PrivateDAO project record.",
   "Public source access supports review, audits, education, contribution, interoperability, and ecosystem collaboration; it does not permit impersonation or misleading official-project claims.",
 ] as const;

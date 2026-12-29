@@ -99,7 +99,7 @@ This is not a concept-only project. PrivateDAO has a live website, customer-faci
 
 ## Ownership And Rights Notice
 
-PrivateDAO, PDAO, the PrivateDAO service matrix, privacy execution claims, private-room workflows, public-private-until-reveal voting posture, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, brand identity, and official deployment surfaces are authored and maintained by Fahd Kotb / Eslam Kotb under the X-PACT GitHub organization unless a specific file states otherwise.
+PrivateDAO, the service matrix, privacy execution claims, private-room workflows, public-private-until-reveal voting posture, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, brand identity, and official deployment surfaces are authored and maintained by Fahd Kotb / Eslam Kotb under the X-PACT GitHub organization unless a specific file states otherwise.
 
 Official sources for ownership and authorship continuity:
 
