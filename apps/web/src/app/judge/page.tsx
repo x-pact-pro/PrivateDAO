@@ -190,13 +190,6 @@ export default function JudgePage() {
       cta: "Open timelock proof",
     },
     {
-      label: "PDAO Token-2022 fixed supply",
-      value: "1,000,000 PDAO",
-      detail: "Mint DFYvBdiv...37Bie is live on Testnet with mint authority disabled and metadata published.",
-      href: "/documents/pdao-token-surface",
-      cta: "Open token proof",
-    },
-    {
       label: "Production readiness aggregate",
       value: "API + stream + proof",
       detail: "One live JSON route summarizes read-node health, QuickNode stream stats, visitor counters, execution counters, freshness, and public verification links.",
