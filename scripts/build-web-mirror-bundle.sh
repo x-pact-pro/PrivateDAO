@@ -15,6 +15,8 @@ fi
 
 mkdir -p "$DIST_DIR"
 rm -rf "$TARGET_DIR" "$ARCHIVE_PATH"
+# Remove prior Next output so deleted pages or metadata cannot survive a static export.
+rm -rf "$WEB_DIR/.next" "$WEB_DIR/out"
 
 case "$MODE" in
   github)
