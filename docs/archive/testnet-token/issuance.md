@@ -22,7 +22,7 @@ PrivateDAO now documents and publishes a live Testnet Token-2022 governance voti
 - Mint-authority disable transaction: `2qFb2dKVEmD2hzmN9d6bajHuxLrk5aqKBvqM1Xb71VNTCfY39XgVV49koPigjoa2Vn41PNMmhp7qxK5KMBxNYvj4`
 - Associated token account: `CeXqKvdjrVYsPZEX2ysBNs6jubofEXEk4emE2qdS4pVg`
 - Current initial supply: `1,000,000 PDAO`
-- Published metadata asset: `docs/archive/testnet-token/metadata.json`
+- Published metadata asset: `docs/assets/pdao-token.json`
 - Canonical live governance DAO: `FEz2hCLGpDhJ3cdAm5CCWFzrKv8vDDzmmt9UjdF2fApZ`
 
 ## Program Identity Boundary

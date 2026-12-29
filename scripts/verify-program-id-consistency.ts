@@ -35,7 +35,7 @@ function verifyDocs() {
     ["docs/anchor-1-migration-evidence-2026-04-30.md", /Program ID: `([^`]+)`/],
     ["docs/android-native.md", /program ID: `([^`]+)`/],
     ["docs/reviewer-fast-path.md", /Program ID: `([^`]+)`/],
-    ["docs/pdao-token.md", /PrivateDAO governance program: `([^`]+)`/],
+    ["docs/archive/testnet-token/issuance.md", /PrivateDAO governance program: `([^`]+)`/],
   ];
 
   for (const [file, pattern] of checks) {

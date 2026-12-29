@@ -11,9 +11,9 @@ function main() {
     if (!proof.pdaoToken) {
         throw new Error("proof registry is missing the PDAO token surface");
     }
-    const metadataPath = path_1.default.resolve("docs/archive/testnet-token/metadata.json");
+    const metadataPath = path_1.default.resolve("docs/assets/pdao-token.json");
     if (!fs_1.default.existsSync(metadataPath)) {
-        throw new Error("missing docs/archive/testnet-token/metadata.json");
+        throw new Error("missing docs/assets/pdao-token.json");
     }
     const metadata = JSON.parse(fs_1.default.readFileSync(metadataPath, "utf8"));
     const readme = fs_1.default.readFileSync(path_1.default.resolve("README.md"), "utf8");
@@ -44,7 +44,7 @@ function main() {
         `PrivateDAO governance program: \`${proof.programId}\``,
         "Token-2022 program:",
         "Program Identity Boundary",
-        "docs/archive/testnet-token/metadata.json",
+        "docs/assets/pdao-token.json",
         "Mint authority: `disabled`",
     ]) {
         assert(pdaoDoc.includes(fragment), `docs/archive/testnet-token/issuance.md is missing token surface fragment: ${fragment}`);
