@@ -3559,7 +3559,7 @@ function persistCommercialOrders() {
   renameSync(tempPath, commercialOrdersPath);
 }
 
-function commercialSolanaAmount(asset: string, priceUsd: number | null, plan: string) {
+function commercialSolanaAmount(asset: string, priceUsd: number | null) {
   if (asset === "USDC_SOL") return { amountAtomic: String(Math.round(Number(priceUsd || 0) * 1_000_000)), amountDisplay: Number(priceUsd || 0), decimals: 6, mint: process.env.PD_SOLANA_USDC_MINT?.trim() || "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" };
   if (asset === "SOL") {
     const solUsd = Number(process.env.PD_SOL_USD_PRICE || 0);
@@ -4024,7 +4024,7 @@ async function handleCommercialOrderPrepare(body: Record<string, unknown>) {
   const asset = commercialAssetFor(stringField(body, "asset", "USDC_SOL"));
   if (!plan.priceUsd || plan.priceUsd <= 0) throw new Error("A paid plan with a concrete price is required for an on-chain order.");
   if (asset.network !== "Solana") throw new Error("The on-chain commercial verifier currently accepts Solana assets only.");
-  const amount = commercialSolanaAmount(asset.asset, plan.priceUsd, plan.licenseType);
+  const amount = commercialSolanaAmount(asset.asset, plan.priceUsd);
   const organizationId = stringField(body, "organizationId").slice(0, 64) || `org_${sha256Hex([customerId, organizationName].join(":")).slice(0, 24)}`;
   const orderId = `ord_${randomUUID().replace(/-/g, "")}`;
   const createdAt = new Date();
