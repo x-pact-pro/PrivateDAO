@@ -129,7 +129,7 @@
   "sandbox_boundaries_labelled": true,
   "ownership_and_rights": {
     "official_project": true,
-    "authorship": "PrivateDAO, PDAO, the service matrix, privacy execution claims, private-room workflows, public-private-until-reveal voting posture, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, brand identity, and official deployment surfaces are authored and maintained by Fahd Kotb / Eslam Kotb under X-PACT unless a file explicitly states otherwise.",
+    "authorship": "PrivateDAO, the service matrix, privacy execution claims, private-room workflows, public-private-until-reveal voting posture, proof routes, reviewer packets, AI-readable layer, media assets, product packaging, brand identity, and official deployment surfaces are authored and maintained by Fahd Kotb / Eslam Kotb under X-PACT unless a file explicitly states otherwise.",
     "official_sources": [
       "https://privatedao.org",
       "https://github.com/X-PACT/PrivateDAO",
