@@ -8,7 +8,7 @@ const capabilityLanes = [
   {
     icon: Gavel,
     title: "1. Coordination core",
-    body: "Create a DAO, prepare a proposal, commit, reveal, execute, inspect PDAO governance-token context, and verify the coordination event on Solana Testnet.",
+    body: "Create a DAO, prepare a proposal, commit, reveal, execute, review governance decisions, and verify the coordination event on Solana Testnet.",
     href: "/govern",
   },
   {
@@ -26,7 +26,7 @@ const capabilityLanes = [
   {
     icon: ReceiptText,
     title: "Proof and judge route",
-    body: "Open live API evidence, explorer signatures, ZK/Groth16 proof packets, Token-2022/PDAO context, and repository evidence from one route.",
+    body: "Open live API evidence, explorer signatures, ZK/Groth16 proof packets, governance and treasury evidence, and repository evidence from one route.",
     href: "/judge",
   },
   {
@@ -92,7 +92,7 @@ export function ProductCommandCenter({ compact = false }: { compact?: boolean })
       {!compact ? (
         <div className="mt-5 grid gap-3 md:grid-cols-4">
           {[
-            ["Live evidence", "Explorer signatures, API receipts, ZK/Groth16 proof, Squads timelock, PDAO/Token-2022 context", "/judge"],
+            ["Live evidence", "Explorer signatures, API receipts, ZK/Groth16 proof, Squads timelock, governance and treasury evidence", "/judge"],
             ["Trust and security", "Custody gates, remediation, audit packets, monitoring surfaces", "/security"],
             ["Learn by doing", "Short lessons that open the matching live product route", "/learn"],
             ["Colosseum entry", "Three-minute purpose, demo video, test paths, repo, proof, and route inventory", "/judge"],
