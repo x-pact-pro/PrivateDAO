@@ -231,6 +231,7 @@ type PilotRequestRow = {
 };
 
 type CommercialLicenseType = "TRIAL" | "COMMUNITY" | "PROFESSIONAL" | "ORGANIZATION" | "ENTERPRISE";
+type CommercialPaymentAsset = "USDC_SOL" | "USDC_ETH" | "SOL" | "ETH" | "BTC" | "WBTC" | "ZEC" | "USDT" | "DAI";
 
 const commercialTrialDays = Math.max(1, Number(process.env.PD_TRIAL_DAYS || 7));
 const defaultSolanaTreasury = "4gEqyhhdmLpgye8ubJzzD4zcNsY7JQoiLBBqnBHoYeUt";
