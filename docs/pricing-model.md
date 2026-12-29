@@ -67,20 +67,6 @@ These plans fit DAOs, teams, and institutions that need a predictable product la
 - selective disclosure and reviewer handoff support
 - launch, custody, and rollout coordination
 
-### Token-aligned access posture
-
-PDAO can support:
-
-- governance rights
-- discount posture
-- treasury alignment
-- contributor incentives
-
-Current boundary:
-
-- the repo does not claim that PDAO is already the universal billing token for every operation
-- the repo does claim that PDAO can become part of the pricing and governance posture without breaking the wallet-first product model
-
 ## 2. Testnet billing rehearsal
 
 The current billing lane is a Testnet rehearsal:
