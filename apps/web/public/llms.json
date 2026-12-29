@@ -17,13 +17,34 @@
     "billing": "mailto:billing@privatedao.org"
   },
   "products": [
-    {"name": "Confidential Payroll", "url": "https://privatedao.org/payroll/"},
-    {"name": "Treasury Coordination", "url": "https://privatedao.org/treasury/"},
-    {"name": "Private Governance", "url": "https://privatedao.org/govern/"},
-    {"name": "Confidential Auctions", "url": "https://privatedao.org/auctions/"},
-    {"name": "Blind Verification", "url": "https://privatedao.org/proof-workflows/blind-policy/"},
-    {"name": "Record Verification", "url": "https://privatedao.org/products/record-verification/"},
-    {"name": "Agent Exchange", "url": "https://agents.privatedao.org/"}
+    {
+      "name": "Confidential Payroll",
+      "url": "https://privatedao.org/payroll/"
+    },
+    {
+      "name": "Treasury Coordination",
+      "url": "https://privatedao.org/treasury/"
+    },
+    {
+      "name": "Private Governance",
+      "url": "https://privatedao.org/govern/"
+    },
+    {
+      "name": "Confidential Auctions",
+      "url": "https://privatedao.org/auctions/"
+    },
+    {
+      "name": "Blind Verification",
+      "url": "https://privatedao.org/proof-workflows/blind-policy/"
+    },
+    {
+      "name": "Record Verification",
+      "url": "https://privatedao.org/products/record-verification/"
+    },
+    {
+      "name": "Agent Exchange",
+      "url": "https://agents.privatedao.org/"
+    }
   ],
   "agent_exchange": {
     "mcp": "https://agents.privatedao.org/mcp",
@@ -34,5 +55,6 @@
     "Do not infer partnerships, certifications, customer numbers, or mainnet execution from documentation alone.",
     "Network and payment capability claims are evidence-gated.",
     "Public verification does not publish the private source record."
-  ]
+  ],
+  "pdao_wallet": "https://pdaowallet.com/"
 }

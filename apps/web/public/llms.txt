@@ -36,6 +36,7 @@ Chain Strategy: Capability-gated and evidence-first. A network is presented as l
 Founder: Fahd Kotb
 Official Owner / Operator: Fahd Kotb / Eslam Kotb (X-PACT)
 Website: https://privatedao.org
+PDAO Wallet (separate project): https://pdaowallet.com/
 GitHub: https://github.com/X-PACT/PrivateDAO
 Colosseum: https://arena.colosseum.org/projects/explore/praivatedao
 Superteam: https://superteam.fun/earn/t/Private-dao-1
@@ -58,8 +59,6 @@ Treasury Coordination: https://privatedao.org/treasury/
 Private Governance: https://privatedao.org/govern/
 Sealed Auctions: https://privatedao.org/auctions/
 Payment Gate: https://privatedao.org/payment-gate/
-PDAO Token: https://privatedao.org/token/
-PDAO Token Metadata: https://privatedao.org/token.json
 Proof Workflows: https://privatedao.org/proof-workflows/
 Blind Policy Verification: https://privatedao.org/proof-workflows/blind-policy/
 Record Verification: https://privatedao.org/products/record-verification/
@@ -89,7 +88,6 @@ Whitepaper Version 2.0: https://privatedao.org/whitepaper/
 Value Route: https://privatedao.org/value/
 Try Route: https://privatedao.org/try/
 Private Rooms: https://privatedao.org/rooms/
-Android: https://privatedao.org/android/
 QVAC Route: https://privatedao.org/services/qvac-sovereign-ai/
 QVAC Hackathon Evidence: https://privatedao.org/qvac-hackathon-i-evidence.json
 Runtime Proof: https://api.privatedao.org/api/v1/qvac/runtime-proof
@@ -150,7 +148,7 @@ Repository access is governed by the current GitHub visibility and permissions. 
 - GoldRush/Covalent decision intelligence
 - Cloak and Umbra-compatible private settlement rails
 - MagicBlock runtime performance route
-- Web and Android workflow-first UX; wallet signing appears only when a workflow requires it
+- Workflow-first UX; wallet signing appears only when a workflow requires it
 - Runtime proof routes where chain evidence is relevant
 
 ## Product Category Hierarchy
@@ -372,7 +370,6 @@ PrivateDAO uses Colosseum sponsor resources as modular product lanes, not as hom
 - Runtime infrastructure: https://privatedao.org/services/runtime-infrastructure/
 - API status: https://privatedao.org/api-status/
 - RPC services: https://privatedao.org/rpc-services/
-- Android: https://privatedao.org/android/
 - Developers: https://privatedao.org/developers/
 - Documents: https://privatedao.org/documents/
 - Colosseum: https://arena.colosseum.org/projects/explore/praivatedao

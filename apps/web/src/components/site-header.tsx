@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, Bot, BookOpen, CheckCircle2, ChevronDown, Code2, Coins, FileCheck2, Gavel, Landmark, Menu, Network, ShieldCheck, Users, WalletCards, X } from "lucide-react";
+import { ArrowUpRight, Bot, BookOpen, CheckCircle2, ChevronDown, Code2, FileCheck2, Gavel, Landmark, Menu, Network, ShieldCheck, Users, WalletCards, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 import { LanguageSwitcher } from "@/components/language-switcher";
@@ -22,7 +22,7 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
         { href: "/govern", label: "Private Governance", description: "Make decisions with the right people.", icon: Users },
       ] },
       { title: "Transact privately", links: [
-        { href: "/wallet", label: "PDAO Wallet", description: "View Mainnet assets and continue into a service.", icon: WalletCards },
+        { href: "https://pdaowallet.com/", label: "PDAO Wallet", description: "Open the standalone PDAO Wallet website.", icon: WalletCards, external: true },
         { href: "/auctions", label: "Confidential Auctions", description: "Keep competing offers private until the result.", icon: Gavel },
         { href: "/payments", label: "Private Settlement", description: "Move an approved transaction through its final step.", icon: WalletCards },
       ] },
@@ -65,8 +65,7 @@ const menus: Record<string, { label: string; columns: readonly MenuColumn[] }> =
     label: "PDAO",
     columns: [
       { title: "The ecosystem", links: [
-        { href: "/token", label: "PDAO", description: "Official token information and current utility.", icon: Coins },
-        { href: "https://agents.privatedao.org/", label: "Agent Marketplace", description: "Discover services for autonomous systems.", icon: Bot, external: true },
+                { href: "https://agents.privatedao.org/", label: "Agent Marketplace", description: "Discover services for autonomous systems.", icon: Bot, external: true },
       ] },
       { title: "Stay connected", links: [
         { href: "/contact", label: "Contact PrivateDAO", description: "Bring us the work that needs to stay private.", icon: Users },
