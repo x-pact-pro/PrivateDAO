@@ -2,8 +2,8 @@
   "name": "PrivateDAO",
   "location": "Warsaw, Poland",
   "website": "https://privatedao.org/",
-  "agent_exchange": "https://agents.pdaowallet.com/",
-  "mcp_endpoint": "https://agents.pdaowallet.com/mcp",
+  "agent_exchange": "https://agents.privatedao.org/",
+  "mcp_endpoint": "https://agents.privatedao.org/mcp",
   "mcp_transport": "streamable-http",
   "entrypoints": {
     "products": "https://privatedao.org/products/",
