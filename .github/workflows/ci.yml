@@ -94,6 +94,9 @@ jobs:
       - name: EVM foundation tests
         run: npm run test:runtime:evm-foundation
 
+      - name: Commercial order lifecycle
+        run: npm run commercial:test:lifecycle
+
       - name: Verify legacy route archive boundary
         run: npm run verify:legacy-route-archive
 
