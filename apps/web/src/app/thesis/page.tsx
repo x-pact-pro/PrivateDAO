@@ -10,7 +10,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = buildRouteMetadata({
   title: "The Coordination Thesis",
   description:
-    "The PrivateDAO coordination thesis: the least decentralized part of every DAO is everything before and after the vote.",
+    "A blockchain-agnostic path from Web2 to Web3 for payroll, procurement and approvals. Keep working data private and share a verifiable outcome.",
   path: "/thesis",
   keywords: ["PrivateDAO thesis", "coordination thesis", "DAO coordination", "confidential coordination infrastructure"],
 });
@@ -37,8 +37,8 @@ export default function ThesisPage() {
   return (
     <OperationsShell
       eyebrow="The Coordination Thesis"
-      title="Organizations should not have to expose their working data to prove that work was done properly."
-      description="PrivateDAO gives companies, institutions, governments, and financial teams a simple way to run sensitive workflows with privacy and accountability in the same process."
+      title="Bring your existing workflows to Web3."
+      description="PrivateDAO takes a blockchain-agnostic approach. Keep the approvals your team already uses, then add a verifiable record on a supported network when a customer, auditor or partner needs proof."
       navigationMode="focused"
       badges={[
         { label: "Enterprise privacy", variant: "cyan" },
@@ -51,8 +51,8 @@ export default function ThesisPage() {
           <ShieldCheck className="mt-1 h-5 w-5 shrink-0 text-[#175cd3]" />
           <div>
             <div className="text-[11px] font-bold uppercase tracking-[0.25em] text-[#175cd3]">Why this matters</div>
-            <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">Privacy is not the opposite of accountability.</h2>
-            <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">It is the operating condition that lets people make honest decisions, protect commercial information, and still give the right audience confidence in the result.</p>
+            <h2 className="mt-3 max-w-4xl text-2xl font-semibold tracking-[-0.03em] text-[#10233f] sm:text-4xl">Prove an approval while keeping the underlying records private.</h2>
+            <p className="mt-4 max-w-4xl text-base leading-8 text-[#5d6d82]">For example, a payroll team can keep individual salaries private while giving a reviewer a way to verify that the authorized payroll run was approved.</p>
           </div>
         </div>
       </section>
