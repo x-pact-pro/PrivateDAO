@@ -273,6 +273,7 @@ or mainnet readiness unless the referenced document says so explicitly.
 - [Fair voting](docs/fair-voting.md)
 - [Wallet runtime](docs/wallet-runtime.md)
 - [Operational evidence](docs/operational-evidence.generated.md)
+- [Archived PrivateDAO testnet attestation](docs/pdao-attestation.generated.json)
 - [Strategy operations](docs/strategy-operations.md)
 - [Reviewer fast path](docs/reviewer-fast-path.md)
 - [Reviewer surface map](docs/reviewer-surface-map.md)
