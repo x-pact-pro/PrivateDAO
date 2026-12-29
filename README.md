@@ -40,26 +40,22 @@ adapters, receipts, and reconciliation boundaries. The public product surface
 is intentionally simple; technical network details remain available for
 builders, reviewers, and operators.
 
-## Next milestone: PDAO Wallet
+## Separate product: PDAO Wallet
 
-The next product milestone is **PDAO Wallet**, an account and policy layer for
-organizations rather than a single consumer wallet. The planned wallet suite
-will support:
+PDAO Wallet is a separately operated self-custody wallet for Solana and EVM
+networks. Its current wallet capabilities, PDAO utility, supported payment
+flows, treasury-conversion status, and product whitepaper are published at
+<https://pdaowallet.com/> and
+<https://pdaowallet.com/pdao-wallet-whitepaper.html>.
 
-- corporate accounts for the six core workflows and institution management;
-- an autonomous AI wallet for bounded, policy-controlled agent operations;
-- a B2B wallet for organizations, counterparties, and service settlement;
-- role-based permissions, approval thresholds, spending policies, signing
-  boundaries, receipts, reconciliation, and audit-ready evidence.
-
-PDAO Wallet will be developed as a capability layer above the PrivateDAO
-Kernel. It will remain independent from any single chain or provider, while
-each network adapter is required to provide real implementation and evidence
-before it is described as supported.
+PDAO Wallet is not a future PrivateDAO milestone or a capability layer above
+the PrivateDAO Kernel. Its wallet, token mint, payment flows, revenue model,
+release status, and support surface are independent. PrivateDAO pages and
+evidence in this repository describe PrivateDAO only.
 
 ## Quantum-security roadmap
 
-PrivateDAO plans a quantum-resilience layer above the Kernel and PDAO Wallet.
+PrivateDAO plans a quantum-resilience layer above its Kernel. This roadmap is specific to PrivateDAO and does not describe PDAO Wallet.
 This work will evaluate current post-quantum and hybrid cryptographic
 libraries, key-agility patterns, signing policies, migration paths, and
 hardware-backed execution as the standards and production libraries mature.
@@ -91,9 +87,10 @@ announcements are retained by the project owner; this repository records the
 program names and their intended technical role without reproducing private
 correspondence.
 
-The PDAO Wallet roadmap will use these relationships for storage, AI
-inference, hardware/performance testing, developer tooling, and operational
-validation as the relevant integrations are enabled. See the [ecosystem program
+PrivateDAO uses these relationships for storage, AI inference,
+hardware/performance testing, developer tooling, and operational validation as
+the relevant integrations are enabled. They do not establish integrations or
+endorsements for PDAO Wallet. See the [ecosystem program
 record](docs/ecosystem-programs.md) for the technical scope and disclosure
 boundary.
 
@@ -170,11 +167,7 @@ value.
 **PDAO Worlds** is the community layer for education, experimentation, and
 shared participation around PrivateDAO. It is separate from the organization
 workflow products and does not change the evidence or security requirements of
-the Kernel, PDAO Wallet, or settlement paths.
-
-### PDAO Wallet
-
-PDAO Wallet publishes its payment utility and treasury model in the [wallet whitepaper](https://pdaowallet.com/pdao-wallet-whitepaper.html).
+the PrivateDAO Kernel or its settlement paths. PDAO Wallet is a separate product.
 
 ## How it works
 
@@ -324,20 +317,22 @@ gates.
 - Investors: <https://privatedao.org/investors/>
 - Payroll: <https://privatedao.org/payroll/>
 - Verification: <https://privatedao.org/verify/>
-- PDAO information: <https://privatedao.org/token/>
+- PDAO Wallet (separate product): <https://pdaowallet.com/>
+- PDAO Wallet utility: <https://pdaowallet.com/pdao-token.html>
+- PDAO Wallet whitepaper: <https://pdaowallet.com/pdao-wallet-whitepaper.html>
 - PDAO Worlds: <https://game.privatedao.org/game/godot/index.html>
 - Machine-readable guide: <https://privatedao.org/llms.txt>
 - Machine-readable manifest: <https://privatedao.org/ai.json>
 - Site execution route inventory: <https://privatedao.org/documents/site-execution-route-inventory-2026-05-27/>
 
-Historical product links are preserved through the site route inventory. The
-public site is the commercial surface; this repository is the implementation,
-evidence, and review surface.
-
-historical links stay alive as bridges to the consolidated commercial
-surfaces. The current evidence record signs from a Solana Testnet wallet; it
-must not be read as Mainnet execution or as a claim that every network is
-write-enabled.
+The public site is the commercial surface; this repository is the
+implementation, evidence, and review surface. PrivateDAO's retired token route
+is not a current product surface. PrivateDAO Testnet governance and engineering
+evidence belong to this project and do not describe the separate PDAO Wallet
+token, its Mainnet utility, or its treasury model. Use the PDAO Wallet links
+above for current wallet and token information. The current PrivateDAO evidence
+record signs from a Solana Testnet wallet and must not be read as Mainnet
+execution or as a claim that every network is write-enabled.
 
 ## Review and Colosseum access
 
