@@ -24,7 +24,7 @@
     {
       "name": "Treasury Coordination",
       "route": "https://privatedao.org/treasury/",
-      "buyer": "organizations with treasury requests, approvals, audit trails, and treasury token coordination",
+      "buyer": "organizations with treasury requests, approvals, audit trails, and treasury asset coordination",
       "purpose": "Coordinate treasury actions with approval records and proof trails."
     },
     {
@@ -48,8 +48,8 @@
   "contact": "https://privatedao.org/contact/",
   "agent_exchange": {
     "name": "PrivateDAO Agent Exchange",
-    "url": "https://agents.pdaowallet.com",
-    "mcp_endpoint": "https://agents.pdaowallet.com/mcp",
+    "url": "https://agents.privatedao.org",
+    "mcp_endpoint": "https://agents.privatedao.org/mcp",
     "transport": "streamable-http",
     "compatibility": [
       "MCP-compatible clients",
@@ -208,7 +208,7 @@
     },
     {
       "name": "Treasury Coordination",
-      "positioning": "Coordinate treasury requests, approvals, spending controls, token context, and audit-ready records."
+      "positioning": "Coordinate treasury requests, approvals, spending controls, supported-asset context, and audit-ready records."
     }
   ],
   "web3_adoption": {
@@ -405,7 +405,7 @@
     "Supabase",
     "AWS hosted API layer",
     "Pyth-compatible price boundary",
-    "Tokens-compatible asset context boundary"
+    "Supported digital-asset context boundary"
   ],
   "colosseum_resource_alignment": [
     {

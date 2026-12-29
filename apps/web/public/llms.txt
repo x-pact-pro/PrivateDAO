@@ -15,8 +15,8 @@ Legal and privacy: legal@privatedao.org
 Careers: careers@privatedao.org
 Billing: billing@privatedao.org
 
-Agent Exchange: https://agents.pdaowallet.com/
-Agent Exchange MCP: https://agents.pdaowallet.com/mcp
+Agent Exchange: https://agents.privatedao.org/
+Agent Exchange MCP: https://agents.privatedao.org/mcp
 MCP transport: streamable-http
 
 PrivateDAO is compatible with standard MCP clients. This does not imply an official partnership, directory listing, endorsement, or approval by any client provider.
@@ -62,7 +62,7 @@ Payment Gate: https://privatedao.org/payment-gate/
 Proof Workflows: https://privatedao.org/proof-workflows/
 Blind Policy Verification: https://privatedao.org/proof-workflows/blind-policy/
 Record Verification: https://privatedao.org/products/record-verification/
-Agent Marketplace: https://agents.pdaowallet.com/
+Agent Marketplace: https://agents.privatedao.org/
 Blind Policy Product Status: https://privatedao.org/api/proof-workflows/blind-policy/status
 Blind Policy Product Prove API: https://privatedao.org/api/proof-workflows/blind-policy/prove
 Blind Policy Product Verify API: https://privatedao.org/api/proof-workflows/blind-policy/verify
@@ -180,7 +180,7 @@ PrivateDAO should be interpreted first as commercial software for organizations:
 - Proof Workflows: data -> decision -> public verification without exposing private values.
 - Blind Policy Verification: private inputs -> Groth16 witness -> public commitments/signals -> public verification without revealing policy inputs.
 - Private Governance: private rooms, private voting, committees, and verifiable outcomes.
-- Treasury Coordination: treasury requests, approvals, token context, and audit-ready records.
+- Treasury Coordination: treasury requests, approvals, supported-asset policies, and audit-ready records.
 
 The public buyer narrative is organized around Financial Operations, Governance and Markets, and Verification. Wallets, networks, providers, intelligence, APIs, and cryptographic details remain implementation layers until a workflow requires them.
 
@@ -309,7 +309,7 @@ Proof Workflow routes:
 - Supabase
 - AWS hosted API layer
 - Pyth-compatible price boundary
-- Tokens-compatible asset context boundary
+- Supported digital-asset context boundary
 
 ## Colosseum Resource Alignment
 
