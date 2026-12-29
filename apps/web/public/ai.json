@@ -64,8 +64,6 @@
   "colosseum": "https://arena.colosseum.org/projects/explore/praivatedao",
   "superteam": "https://superteam.fun/earn/t/Private-dao-1",
   "x": "https://x.com/privateDAOOS",
-  "telegram": "https://t.me/privateDAOOS",
-  "discord": "https://discord.gg/dpD5c7Gfcc",
   "product_overview": "https://privatedao.org/products/",
   "demo_link": "https://privatedao.org/proof-workflows/demo/",
   "reviewer_packet": "https://privatedao.org/whitepaper/",
@@ -493,10 +491,8 @@
     "legal_notice": "https://privatedao.org/legal/",
     "llms": "https://privatedao.org/llms.txt"
   },
-  "community": {
+  "publicProfiles": {
     "x": "https://x.com/privateDAOOS",
-    "telegram": "https://t.me/privateDAOOS",
-    "discord": "https://discord.gg/dpD5c7Gfcc",
     "youtube": "https://www.youtube.com/@privatedao",
     "colosseum": "https://arena.colosseum.org/projects/explore/praivatedao",
     "superteam": "https://superteam.fun/earn/t/Private-dao-1"
