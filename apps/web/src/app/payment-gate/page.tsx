@@ -54,9 +54,6 @@ export default function PaymentGatePage() {
                 Product checkout
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link href="/token" className={cn(buttonVariants({ size: "sm", variant: "outline" }))}>
-                Community token
-              </Link>
             </div>
           </div>
         </div>
