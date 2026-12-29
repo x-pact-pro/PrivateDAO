@@ -2,10 +2,7 @@ import Link from "next/link";
 import { ArrowRight, BadgeCheck, RadioTower, ShieldCheck, WalletCards } from "lucide-react";
 
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import {
-  PRIVATE_DAO_GOVERNANCE_MINT,
-  PRIVATE_DAO_PROGRAM_ID,
-} from "@/lib/onchain-parity.generated";
+import { PRIVATE_DAO_PROGRAM_ID } from "@/lib/onchain-parity.generated";
 import { getRpcFastInfrastructureSnapshot } from "@/lib/rpcfast-infrastructure";
 import { buildSolanaAccountUrl } from "@/lib/solana-network";
 
@@ -77,7 +74,7 @@ export function ExecutionSpineSurface({ compact = false, context = "start" }: Ex
     },
     {
       title: "Sign the action",
-      detail: `The signer still lands on program ${shorten(PRIVATE_DAO_PROGRAM_ID)} and governance mint ${shorten(PRIVATE_DAO_GOVERNANCE_MINT)} while the product keeps the approval flow readable.`,
+      detail: `The signer submits the reviewed action to program ${shorten(PRIVATE_DAO_PROGRAM_ID)} while the product keeps the approval flow readable.`,
       icon: BadgeCheck,
       href: buildSolanaAccountUrl(PRIVATE_DAO_PROGRAM_ID),
       cta: "Inspect program",

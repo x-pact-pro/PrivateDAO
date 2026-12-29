@@ -175,10 +175,6 @@ export function VoteModal({ proposal, handoff, onClose }: VoteModalProps) {
                   <div className="mt-2 text-white">{summary.amountOrAsset}</div>
                 </div>
                 <div className="rounded-2xl border border-white/8 bg-black/20 p-3 text-sm text-white/68">
-                  <div className="text-[11px] uppercase tracking-[0.22em] text-white/40">Mint</div>
-                  <div className="mt-2 break-all text-white">{summary.governanceMint}</div>
-                </div>
-                <div className="rounded-2xl border border-white/8 bg-black/20 p-3 text-sm text-white/68">
                   <div className="text-[11px] uppercase tracking-[0.22em] text-white/40">Timelock / gate</div>
                   <div className="mt-2 text-white">{summary.timelock}</div>
                 </div>

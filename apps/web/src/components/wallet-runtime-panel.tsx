@@ -7,11 +7,7 @@ import { ExecutionSurfaceInline } from "@/components/execution-surface-inline";
 import { WalletConnectButton } from "@/components/wallet-connect-button";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import {
-  PRIVATE_DAO_GOVERNANCE_MINT,
-  PRIVATE_DAO_GOVERNANCE_TOKEN_PROGRAM,
-  PRIVATE_DAO_PROGRAM_ID,
-} from "@/lib/onchain-parity.generated";
+import { PRIVATE_DAO_PROGRAM_ID } from "@/lib/onchain-parity.generated";
 import { PRIVATE_DAO_NETWORK } from "@/lib/onchain-parity";
 import type { ExecutionSurfaceSnapshot } from "@/lib/devnet-service-metrics";
 
@@ -57,8 +53,6 @@ export function WalletRuntimePanel({ executionSnapshot }: WalletRuntimePanelProp
             <div className="mt-3 grid gap-3 text-sm leading-7 text-white/58">
               <div>Network: {PRIVATE_DAO_NETWORK}</div>
               <div>Program ID: {shortenAddress(PRIVATE_DAO_PROGRAM_ID)}</div>
-              <div>Governance mint: {shortenAddress(PRIVATE_DAO_GOVERNANCE_MINT)}</div>
-              <div>Token program: {shortenAddress(PRIVATE_DAO_GOVERNANCE_TOKEN_PROGRAM)}</div>
             </div>
           </div>
           <div className="rounded-3xl border border-white/8 bg-black/20 p-4">
