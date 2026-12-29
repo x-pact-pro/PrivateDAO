@@ -291,7 +291,6 @@ Proof Workflow routes:
 
 - Solana
 - Anchor
-- Token-2022
 - ZK commit-reveal
 - REFHE
 - MagicBlock
