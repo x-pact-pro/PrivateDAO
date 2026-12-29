@@ -48,8 +48,8 @@
   "contact": "https://privatedao.org/contact/",
   "agent_exchange": {
     "name": "PrivateDAO Agent Exchange",
-    "url": "https://agents.pdaowallet.com",
-    "mcp_endpoint": "https://agents.pdaowallet.com/mcp",
+    "url": "https://agents.privatedao.org",
+    "mcp_endpoint": "https://agents.privatedao.org/mcp",
     "transport": "streamable-http",
     "compatibility": [
       "MCP-compatible clients",
