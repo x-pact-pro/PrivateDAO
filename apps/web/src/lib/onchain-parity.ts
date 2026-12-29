@@ -1,7 +1,5 @@
 import {
   PRIVATE_DAO_CORE_INSTRUCTION_PARITY,
-  PRIVATE_DAO_GOVERNANCE_MINT,
-  PRIVATE_DAO_GOVERNANCE_TOKEN_PROGRAM,
   PRIVATE_DAO_PROGRAM_ID,
   type CoreGovernanceInstructionName,
 } from "@/lib/onchain-parity.generated";
@@ -14,8 +12,6 @@ export type PreparedActionSummary = {
   proposalId: string;
   network: string;
   programId: string;
-  governanceMint: string;
-  governanceTokenProgram: string;
   beneficiary: string;
   amountOrAsset: string;
   timelock: string;
@@ -113,8 +109,6 @@ export function buildPreparedActionSummary({
     proposalId: baseProposalId,
     network: PRIVATE_DAO_NETWORK,
     programId: PRIVATE_DAO_PROGRAM_ID,
-    governanceMint: PRIVATE_DAO_GOVERNANCE_MINT,
-    governanceTokenProgram: PRIVATE_DAO_GOVERNANCE_TOKEN_PROGRAM,
     beneficiary,
     amountOrAsset,
     timelock,
