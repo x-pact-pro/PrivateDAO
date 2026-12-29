@@ -7,8 +7,8 @@ Identity: PrivateDAO
 Location: Warsaw, Poland
 Positioning: Private decisions. Verifiable outcomes.
 Website: https://privatedao.org/
-Agent Exchange: https://agents.pdaowallet.com/
-MCP endpoint: https://agents.pdaowallet.com/mcp
+Agent Exchange: https://agents.privatedao.org/
+MCP endpoint: https://agents.privatedao.org/mcp
 MCP transport: streamable-http
 
 Start here:
