@@ -5,7 +5,6 @@ import { ArrowRight, Mail, Send } from "lucide-react";
 import { OperationsShell } from "@/components/operations-shell";
 import { buttonVariants } from "@/components/ui/button";
 import { buildRouteMetadata } from "@/lib/route-metadata";
-import { VERIFIED_PDAO_HOLDERS_URL } from "@/lib/site-data";
 import { cn } from "@/lib/utils";
 import { companyLocation, contactEmails } from "@/lib/site-brand";
 
@@ -29,7 +28,6 @@ const contacts = [
   ["Billing", contactEmails.billing, `mailto:${contactEmails.billing}`, Mail],
   ["Telegram", "@privateDAOOS", "https://t.me/privateDAOOS", Send],
   ["X", "@privateDAOOS", "https://x.com/privateDAOOS", ArrowRight],
-  ["PDAO community", "Verified holders", VERIFIED_PDAO_HOLDERS_URL, Send],
 ] as const;
 
 export default function ContactPage() {
