@@ -9,6 +9,9 @@
 	@pdao_wallet path /wallet /wallet/ /wallet/*
 	redir @pdao_wallet https://pdaowallet.com/ permanent
 
+	@pdao_wallet_runtime path /documents/browser-wallet-runtime /documents/browser-wallet-runtime/ /documents/browser-wallet-runtime/*
+	redir @pdao_wallet_runtime https://pdaowallet.com/ permanent
+
 	@retired_pdao_token path /token /token/ /token/* /token.json /documents/token-architecture /documents/token-architecture/ /documents/pdao-token-surface /documents/pdao-token-surface/ /assets/pdao-token.json
 	respond @retired_pdao_token "This resource is no longer published on PrivateDAO." 410
 
