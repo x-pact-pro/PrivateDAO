@@ -73,6 +73,16 @@ for file in "${crawler_files[@]}"; do
   fi
 done
 
+if [[ -f "$TARGET_DIR/robots.txt" ]] && grep -Eiq '^Disallow:[[:space:]]*/(documents|viewer)/' "$TARGET_DIR/robots.txt"; then
+  echo "Robots rules prevent crawlers from seeing retired document responses." >&2
+  exit 1
+fi
+
+if grep -R -I -Eiq 'PDAO_SOL|PrivateDAO Governance Token|PDAO Token Surface|actual live governance mint|token-architecture|pdao-token-surface|browser-wallet-runtime' "$TARGET_DIR"; then
+  echo "Retired PDAO token or wallet content remains anywhere in the static mirror." >&2
+  exit 1
+fi
+
 if ! tar -tzf "$ARCHIVE_PATH" >/dev/null; then
   echo "Mirror archive is not readable: $ARCHIVE_PATH" >&2
   exit 1
