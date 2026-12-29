@@ -14,6 +14,7 @@ Billing: billing@privatedao.org
 Agent Exchange: https://agents.privatedao.org/
 MCP endpoint: https://agents.privatedao.org/mcp
 MCP transport: streamable-http
+PDAO Wallet (separate project): https://pdaowallet.com/
 
 Compatibility with ChatGPT remote MCP, Claude remote MCP, OpenClaw, or any other MCP client must be verified in the relevant client. It does not imply an official partnership, endorsement, or directory listing.
 

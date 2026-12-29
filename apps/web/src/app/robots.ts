@@ -42,7 +42,6 @@ export default function robots(): MetadataRoute.Robots {
           "/investors/",
           "/roadmap/",
           "/whitepaper/",
-          "/token/",
           "/thesis/",
           "/about/",
           "/contact/",

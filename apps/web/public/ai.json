@@ -45,24 +45,19 @@
   "github_organization": "X-PACT",
   "website": "https://privatedao.org",
   "location": "Warsaw, Poland",
-  "contact": {
-    "general": "mailto:hello@privatedao.org",
-    "business": "mailto:business@privatedao.org",
-    "sales": "mailto:sales@privatedao.org",
-    "partners": "mailto:partners@privatedao.org",
-    "developers": "mailto:developers@privatedao.org",
-    "support": "mailto:support@privatedao.org",
-    "security": "mailto:security@privatedao.org",
-    "legal": "mailto:legal@privatedao.org",
-    "careers": "mailto:careers@privatedao.org",
-    "billing": "mailto:billing@privatedao.org"
-  },
+  "contact": "https://privatedao.org/contact/",
   "agent_exchange": {
     "name": "PrivateDAO Agent Exchange",
     "url": "https://agents.privatedao.org",
     "mcp_endpoint": "https://agents.privatedao.org/mcp",
     "transport": "streamable-http",
-    "compatibility": ["MCP-compatible clients", "ChatGPT remote MCP where available", "Claude remote MCP where available", "OpenClaw", "generic MCP clients"]
+    "compatibility": [
+      "MCP-compatible clients",
+      "ChatGPT remote MCP where available",
+      "Claude remote MCP where available",
+      "OpenClaw",
+      "generic MCP clients"
+    ]
   },
   "llms_full": "https://privatedao.org/llms-full.txt",
   "repo": "https://github.com/X-PACT/PrivateDAO",
@@ -80,8 +75,6 @@
   "products": "https://privatedao.org/products/",
   "sealed_auctions": "https://privatedao.org/auctions/",
   "payment_gate": "https://privatedao.org/payment-gate/",
-  "pdao_token": "https://privatedao.org/token/",
-  "pdao_token_metadata": "https://privatedao.org/token.json",
   "enterprise": "https://privatedao.org/enterprise/",
   "commercial_checkout_status": "https://api.privatedao.org/api/v1/commercial/checkout/status",
   "payment_gate_status": "https://api.privatedao.org/api/v1/payment-gate/random/status",
@@ -148,7 +141,6 @@
     ],
     "protected_materials": [
       "PrivateDAO name and official project identity",
-      "PDAO token identity and official governance-token context",
       "official website and deployment surfaces",
       "official GitHub repository history",
       "service matrices and privacy execution claim structure",
@@ -178,23 +170,34 @@
     "asset context before decisions",
     "price context before payout or treasury execution",
     "QVAC local AI governance assistant",
-    "web and Android workflow-first UX with wallet signing only when required",
+    "workflow-first UX with wallet signing only when required",
     "evidence-gated network proof routes, including verified Solana Testnet paths"
   ],
   "primary_product_categories": [
     {
       "name": "Financial Operations",
-      "products": ["Confidential Payroll", "Treasury Coordination", "Private Settlement Workflows"],
+      "products": [
+        "Confidential Payroll",
+        "Treasury Coordination",
+        "Private Settlement Workflows"
+      ],
       "positioning": "Run sensitive financial work with policy, approval, and a verifiable outcome."
     },
     {
       "name": "Governance and Markets",
-      "products": ["Private Governance", "Confidential Auctions"],
+      "products": [
+        "Private Governance",
+        "Confidential Auctions"
+      ],
       "positioning": "Coordinate decisions and commercial intent privately until the result is ready to share."
     },
     {
       "name": "Verification",
-      "products": ["Blind Verification", "Record Verification", "Private Identity Verification"],
+      "products": [
+        "Blind Verification",
+        "Record Verification",
+        "Private Identity Verification"
+      ],
       "positioning": "Prove identity-related requirements, records, or workflow conditions without exposing the source data."
     },
     {
@@ -213,7 +216,14 @@
   "web3_adoption": {
     "message": "An organization does not need to become a Web3 or crypto company to use PrivateDAO.",
     "capability": "Data providers, financial services, institutions, and enterprise platforms can add Web3 coordination and verifiable outcomes behind a familiar workflow.",
-    "products": ["Confidential Payroll", "Treasury Coordination", "Private Governance", "Confidential Auctions", "Blind Verification", "Record Verification"]
+    "products": [
+      "Confidential Payroll",
+      "Treasury Coordination",
+      "Private Governance",
+      "Confidential Auctions",
+      "Blind Verification",
+      "Record Verification"
+    ]
   },
   "advanced_modules": [
     "confidential payroll",
@@ -221,7 +231,6 @@
     "compensation systems",
     "vesting systems",
     "settlement workflows",
-    "Android",
     "judge/reviewer tools",
     "raw integration reports",
     "network diagnostics"
@@ -507,7 +516,6 @@
   ],
   "customer_facing_promise": "Private decisions. Verifiable outcomes.",
   "proof_runtime_boundary": "Solana and QuickNode are used as runtime/proof and chain-data providers where relevant; commercial Proof Workflows can run as business workflows without requiring the buyer to understand blockchain networks.",
-  "contact": "https://privatedao.org/contact/",
   "advanced_or_developer_routes": {
     "developers": "https://privatedao.org/developers/",
     "documents": "https://privatedao.org/documents/",
@@ -539,9 +547,9 @@
     "/documents/*",
     "/matrix/",
     "/developers/",
-    "/android/",
     "/judge/",
     "/proof/",
     "/api-status/"
-  ]
+  ],
+  "pdao_wallet": "https://pdaowallet.com/"
 }

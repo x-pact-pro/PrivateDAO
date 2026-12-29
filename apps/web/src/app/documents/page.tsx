@@ -8,7 +8,7 @@ export const metadata: Metadata = buildRouteMetadata({
   title: "PrivateDAO | Current resources",
   description: "Current PrivateDAO product and company links. Historical materials are not current product documentation.",
   path: "/documents",
-  keywords: ["PrivateDAO", "products", "whitepaper", "contact", "PDAO"],
+  keywords: ["PrivateDAO", "products", "whitepaper", "contact"],
 });
 
 const productLinks = [
@@ -23,19 +23,26 @@ const productLinks = [
 const informationLinks = [
   ["Why PrivateDAO", "The simple idea behind private work and verifiable outcomes.", "/thesis/"],
   ["Whitepaper", "The product model, boundaries, and long-term direction.", "/whitepaper/"],
-  ["PDAO", "Official public token and ecosystem information.", "/token/"],
+  ["PDAO Wallet", "Open the standalone PDAO Wallet project.", "https://pdaowallet.com/"],
   ["Contact", "Talk to PrivateDAO about a private workflow.", "/contact/"],
 ] as const;
 
 function LinkCard({ label, description, href }: { label: string; description: string; href: string }) {
-  return (
-    <Link href={href} className="group flex min-h-24 items-start justify-between gap-4 rounded-2xl border border-[#d9e4f1] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#1769e8] hover:shadow-[0_12px_30px_rgba(23,105,232,0.1)]">
+  const content = (
+    <>
       <span>
         <span className="block font-semibold text-[#10233f]">{label}</span>
         <span className="mt-2 block text-sm leading-6 text-[#5d6d82]">{description}</span>
       </span>
       <ArrowUpRight className="mt-0.5 h-4 w-4 shrink-0 text-[#1769e8] transition group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
-    </Link>
+    </>
+  );
+  const className = "group flex min-h-24 items-start justify-between gap-4 rounded-2xl border border-[#d9e4f1] bg-white p-5 transition hover:-translate-y-0.5 hover:border-[#1769e8] hover:shadow-[0_12px_30px_rgba(23,105,232,0.1)]";
+
+  return href.startsWith("https://") ? (
+    <a href={href} target="_blank" rel="noopener noreferrer" className={className}>{content}</a>
+  ) : (
+    <Link href={href} className={className}>{content}</Link>
   );
 }
 
@@ -58,7 +65,7 @@ export default function DocumentsPage() {
 
         <section className="mt-14" aria-labelledby="information-heading">
           <div className="flex items-center gap-3"><FileText className="h-5 w-5 text-[#1769e8]" aria-hidden="true" /><h2 id="information-heading" className="text-2xl font-semibold tracking-[-0.035em]">Company information</h2></div>
-          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {informationLinks.map(([label, description, href]) => <LinkCard key={href} label={label} description={description} href={href} />)}
           </div>
         </section>

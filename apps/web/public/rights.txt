@@ -1,7 +1,6 @@
 PrivateDAO Rights, Authorship, and Official Project Notice
 
 Project: PrivateDAO
-Token identity: PDAO
 Official website: https://privatedao.org
 Official repository: https://github.com/X-PACT/PrivateDAO
 Official AI manifest: https://privatedao.org/ai.json

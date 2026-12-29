@@ -1,5 +1,4 @@
 import { competitionTrackWorkspaces, proposalRegistry } from "@/lib/site-data";
-import { getPdaoTokenStrategySnapshot } from "@/lib/pdao-token-strategy";
 import { getCompetitionLaneLabel } from "@/lib/competition-lane-labels";
 import { getSubmissionCoachPlan } from "@/lib/submission-coach";
 import { getTreasuryReceiveConfig } from "@/lib/treasury-receive-config";
@@ -26,16 +25,6 @@ export type AssistantSuggestion = {
     reviewerPacketHref: string;
     bestRouteLabel: string;
     bestRouteHref: string;
-  } | {
-    kind: "token-truth";
-    title: string;
-    whatItIs: string;
-    whatItIsNot: string;
-    gates: string;
-    bestProofRouteLabel: string;
-    bestProofRouteHref: string;
-    tokenSurfaceLabel: string;
-    tokenSurfaceHref: string;
   };
   relatedRoutes: Array<{
     label: string;
@@ -121,21 +110,6 @@ function hasAuddTreasuryIntent(normalized: string) {
   ].some((term) => normalized.includes(term));
 }
 
-function hasTokenTruthIntent(normalized: string) {
-  return [
-    "pdao",
-    "token utility",
-    "governance token",
-    "payments token",
-    "payment token",
-    "token strategy",
-    "token surface",
-    "testnet token",
-    "live token",
-    "governance mint",
-  ].some((term) => normalized.includes(term));
-}
-
 function getPusdTreasuryBlock(normalized: string): AssistantSuggestion["queryBlock"] | undefined {
   if (!hasPusdTreasuryIntent(normalized)) return undefined;
 
@@ -199,31 +173,6 @@ function getPaymentsTruthBlock(normalized: string): AssistantSuggestion["queryBl
   };
 }
 
-function getTokenTruthBlock(normalized: string): AssistantSuggestion["queryBlock"] | undefined {
-  if (!hasTokenTruthIntent(normalized)) return undefined;
-
-  const snapshot = getPdaoTokenStrategySnapshot("documents");
-  const whatItIs = `${snapshot.network} governance and coordination token with live mint ${snapshot.mint}.`;
-  const whatItIsNot =
-    "Built as a governance and coordination token first, with payment and settlement rails handled through the broader product infrastructure instead of speculative token positioning.";
-  const gates = snapshot.gates
-    .slice(0, 3)
-    .map((item) => item.label)
-    .join(" · ");
-
-  return {
-    kind: "token-truth",
-    title: "PDAO token truth",
-    whatItIs,
-    whatItIsNot,
-    gates,
-    bestProofRouteLabel: "Open PDAO token surface",
-    bestProofRouteHref: snapshot.tokenSurfaceHref,
-    tokenSurfaceLabel: "Open token architecture",
-    tokenSurfaceHref: snapshot.tokenArchitectureHref,
-  };
-}
-
 function getJupiterRouteBlock(normalized: string): AssistantSuggestion["queryBlock"] | undefined {
   if (!hasJupiterRouteIntent(normalized)) return undefined;
 
@@ -244,7 +193,7 @@ function getJupiterRouteBlock(normalized: string): AssistantSuggestion["queryBlo
 }
 
 function getHighPriorityQueryBlock(normalized: string): AssistantSuggestion["queryBlock"] | undefined {
-  return getAuddTreasuryBlock(normalized) ?? getPusdTreasuryBlock(normalized) ?? getJupiterRouteBlock(normalized) ?? getTokenTruthBlock(normalized) ?? getPaymentsTruthBlock(normalized);
+  return getAuddTreasuryBlock(normalized) ?? getPusdTreasuryBlock(normalized) ?? getJupiterRouteBlock(normalized) ?? getPaymentsTruthBlock(normalized);
 }
 
 const assistantIntents: AssistantIntent[] = [
@@ -289,19 +238,6 @@ const assistantIntents: AssistantIntent[] = [
       { label: "Govern", href: "/govern#proposal-review-action" },
     ],
     keywords: ["jupiter", "swap", "rebalance", "treasury swap", "treasury rebalance", "quote preview", "slippage", "micropayment rail", "agentic micropayment", "nanopayment"],
-  },
-  {
-    title: "Open the PDAO token truth path",
-    summary:
-      "Use the token surface and token architecture docs when the reviewer wants the live governance mint boundary, token utility, token-gated participation, or the exact distinction between governance coordination and payment rails.",
-    primaryActionLabel: "Open PDAO token surface",
-    primaryActionHref: "/documents/pdao-token-surface",
-    relatedRoutes: [
-      { label: "Token Architecture", href: "/documents/token-architecture" },
-      { label: "Govern", href: "/govern" },
-      { label: "Live State", href: "/live" },
-    ],
-    keywords: ["pdao", "token utility", "governance token", "payments token", "token strategy", "governance mint"],
   },
   {
     title: "Start a normal-user PrivateDAO flow",
@@ -1200,25 +1136,6 @@ function getTelemetrySuggestion(query: string): AssistantSuggestion | null {
   };
 }
 
-function getTokenTruthSuggestion(query: string): AssistantSuggestion | null {
-  const normalized = query.trim().toLowerCase();
-  if (!normalized || !hasTokenTruthIntent(normalized)) return null;
-
-  return {
-    title: "Open the PDAO token truth path",
-    summary:
-      "Start from the PDAO token surface, then open token architecture, then continue into govern or live state to see the token as live governance coordination rather than speculative token copy.",
-    primaryActionLabel: "Open PDAO token surface",
-    primaryActionHref: "/documents/pdao-token-surface",
-    relatedRoutes: [
-      { label: "1. PDAO token surface", href: "/documents/pdao-token-surface" },
-      { label: "2. Token architecture", href: "/documents/token-architecture" },
-      { label: "3. Govern", href: "/govern" },
-    ],
-    queryBlock: getTokenTruthBlock(normalized),
-  };
-}
-
 function getTrackReviewerPacketSuggestion(query: string): AssistantSuggestion | null {
   const normalized = query.trim().toLowerCase();
   if (!normalized) return null;
@@ -1277,9 +1194,6 @@ export function getAssistantSuggestion(query: string): AssistantSuggestion {
 
   const treasuryProfileSuggestion = getTreasuryProfileSuggestion(normalized);
   if (treasuryProfileSuggestion) return treasuryProfileSuggestion;
-
-  const tokenTruthSuggestion = getTokenTruthSuggestion(normalized);
-  if (tokenTruthSuggestion) return tokenTruthSuggestion;
 
   const custodyTruthSuggestion = getCustodyTruthSuggestion(normalized);
   if (custodyTruthSuggestion) return custodyTruthSuggestion;

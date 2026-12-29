@@ -18,7 +18,7 @@ const legacyRedirects: Record<string, string> = {
   "/governance-template": "/govern",
   "/payment-template": "/treasury",
   "/runtime-template": "/whitepaper",
-  "/wallet-template": "/wallet",
+  "/wallet-template": "/developers",
   "/whiteprint": "/whitepaper",
   "/rpc-services": "/whitepaper",
   "/api-status": "/whitepaper",
@@ -61,6 +61,8 @@ const legacyRedirects: Record<string, string> = {
 
 export function proxy(request: NextRequest) {
   const pathname = request.nextUrl.pathname.replace(/\/+$/, "") || "/";
+  if (pathname === "/wallet") return NextResponse.redirect("https://pdaowallet.com/", 308);
+  if (pathname === "/token" || pathname.startsWith("/token/") || pathname === "/token.json" || pathname === "/documents/token-architecture" || pathname.startsWith("/documents/token-architecture/") || pathname === "/documents/pdao-token-surface" || pathname.startsWith("/documents/pdao-token-surface/")) return new NextResponse(null, { status: 410 });
   const destination = legacyRedirects[pathname];
   if (destination) {
     const redirectUrl = request.nextUrl.clone();

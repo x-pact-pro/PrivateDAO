@@ -21,7 +21,6 @@ import { OperationsShell } from "@/components/operations-shell";
 import { PlatformServiceArchitecture } from "@/components/platform-service-architecture";
 import { PlatformCapabilityStack } from "@/components/platform-capability-stack";
 import { PaymentsTruthStrip } from "@/components/payments-truth-strip";
-import { PdaoTokenStrategyStrip } from "@/components/pdao-token-strategy-strip";
 import { ProjectOperatingMap } from "@/components/project-operating-map";
 import { ReviewerTelemetryTruthStrip } from "@/components/reviewer-telemetry-truth-strip";
 import { ReadNodeActivationStrip } from "@/components/read-node-activation-strip";
@@ -201,9 +200,6 @@ export default function ServicesPage() {
             <Suspense fallback={null}>
               <AuthoritativeExecutionTrail context="services" runtimeSnapshot={runtimeSnapshot} />
             </Suspense>
-          </div>
-          <div>
-            <PdaoTokenStrategyStrip context="services" />
           </div>
           <div>
             <ReviewerTelemetryTruthStrip
