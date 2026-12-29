@@ -180,7 +180,7 @@ PrivateDAO should be interpreted first as commercial software for organizations:
 - Proof Workflows: data -> decision -> public verification without exposing private values.
 - Blind Policy Verification: private inputs -> Groth16 witness -> public commitments/signals -> public verification without revealing policy inputs.
 - Private Governance: private rooms, private voting, committees, and verifiable outcomes.
-- Treasury Coordination: treasury requests, approvals, token context, and audit-ready records.
+- Treasury Coordination: treasury requests, approvals, supported-asset policies, and audit-ready records.
 
 The public buyer narrative is organized around Financial Operations, Governance and Markets, and Verification. Wallets, networks, providers, intelligence, APIs, and cryptographic details remain implementation layers until a workflow requires them.
 
@@ -309,7 +309,7 @@ Proof Workflow routes:
 - Supabase
 - AWS hosted API layer
 - Pyth-compatible price boundary
-- Tokens-compatible asset context boundary
+- Supported digital-asset context boundary
 
 ## Colosseum Resource Alignment
 
