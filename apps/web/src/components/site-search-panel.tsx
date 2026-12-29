@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, BanknoteArrowDown, Coins, LockKeyhole, Search, ShieldCheck, Sparkles, WalletCards } from "lucide-react";
+import { ArrowRight, BanknoteArrowDown, Search, ShieldCheck, Sparkles, WalletCards } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { getSiteSearchResults } from "@/lib/site-search";
