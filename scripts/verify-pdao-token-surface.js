@@ -11,14 +11,14 @@ function main() {
     if (!proof.pdaoToken) {
         throw new Error("proof registry is missing the PDAO token surface");
     }
-    const metadataPath = path_1.default.resolve("docs/assets/pdao-token.json");
+    const metadataPath = path_1.default.resolve("docs/archive/testnet-token/metadata.json");
     if (!fs_1.default.existsSync(metadataPath)) {
-        throw new Error("missing docs/assets/pdao-token.json");
+        throw new Error("missing docs/archive/testnet-token/metadata.json");
     }
     const metadata = JSON.parse(fs_1.default.readFileSync(metadataPath, "utf8"));
     const readme = fs_1.default.readFileSync(path_1.default.resolve("README.md"), "utf8");
-    const tokenDoc = fs_1.default.readFileSync(path_1.default.resolve("docs/token.md"), "utf8");
-    const pdaoDoc = fs_1.default.readFileSync(path_1.default.resolve("docs/pdao-token.md"), "utf8");
+    const tokenDoc = fs_1.default.readFileSync(path_1.default.resolve("docs/archive/testnet-token/design.md"), "utf8");
+    const pdaoDoc = fs_1.default.readFileSync(path_1.default.resolve("docs/archive/testnet-token/issuance.md"), "utf8");
     assert(metadata.name === "PDAO", "PDAO metadata name mismatch");
     assert(metadata.symbol === "PDAO", "PDAO metadata symbol mismatch");
     assert(metadata.image === "https://privatedao.org/assets/logo.png", "PDAO metadata image mismatch");
@@ -27,20 +27,13 @@ function main() {
     assert(metadata.attributes.some((entry) => entry.trait_type === "Mint" && entry.value === proof.pdaoToken?.mint), "PDAO metadata is missing the live mint");
     assert(metadata.properties?.category === "image", "PDAO metadata category mismatch");
     assert(Boolean(metadata.properties?.files?.some((entry) => entry.uri === "https://privatedao.org/assets/logo.png")), "PDAO metadata files are missing the canonical logo");
-    for (const fragment of [
-        "docs/pdao-token.md",
-        "docs/pdao-attestation.generated.json",
-        proof.pdaoToken.mint,
-        "1,000,000 PDAO",
-    ]) {
-        assert(readme.includes(fragment), `README is missing token surface fragment: ${fragment}`);
-    }
-    for (const fragment of [
+    assert(readme.includes("https://pdaowallet.com/pdao-wallet-whitepaper.html"), "README must point to the current wallet whitepaper");
+  for (const fragment of [
         "Token Name: `PrivateDAO Governance Token`",
         "Symbol: `PDAO`",
         "Launch Platform: `DeAura`",
     ]) {
-        assert(tokenDoc.includes(fragment), `docs/token.md is missing token architecture fragment: ${fragment}`);
+        assert(tokenDoc.includes(fragment), `docs/archive/testnet-token/design.md is missing token architecture fragment: ${fragment}`);
     }
     for (const fragment of [
         proof.pdaoToken.mint,
@@ -51,13 +44,13 @@ function main() {
         `PrivateDAO governance program: \`${proof.programId}\``,
         "Token-2022 program:",
         "Program Identity Boundary",
-        "docs/assets/pdao-token.json",
+        "docs/archive/testnet-token/metadata.json",
         "Mint authority: `disabled`",
     ]) {
-        assert(pdaoDoc.includes(fragment), `docs/pdao-token.md is missing token surface fragment: ${fragment}`);
+        assert(pdaoDoc.includes(fragment), `docs/archive/testnet-token/issuance.md is missing token surface fragment: ${fragment}`);
     }
     if (proof.pdaoToken.canonicalGovernanceDao) {
-        assert(pdaoDoc.includes(proof.pdaoToken.canonicalGovernanceDao), "docs/pdao-token.md is missing canonical governance DAO reference");
+        assert(pdaoDoc.includes(proof.pdaoToken.canonicalGovernanceDao), "docs/archive/testnet-token/issuance.md is missing canonical governance DAO reference");
     }
     if (proof.pdaoToken.mintAuthorityStatus) {
         assert(proof.pdaoToken.mintAuthorityStatus === "disabled", "proof registry must report disabled PDAO mint authority");

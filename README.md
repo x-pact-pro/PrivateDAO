@@ -172,15 +172,9 @@ shared participation around PrivateDAO. It is separate from the organization
 workflow products and does not change the evidence or security requirements of
 the Kernel, PDAO Wallet, or settlement paths.
 
-### PDAO token surface
+### PDAO Wallet
 
-The current published token surface is documented in
-[`docs/pdao-token.md`](docs/pdao-token.md) and the machine-readable
-attestation is [`docs/pdao-attestation.generated.json`](docs/pdao-attestation.generated.json).
-The documented Testnet governance token is `PDAO` with mint
-`DFYvBdivHCe4bSErgCiKm2RhwGEcZYbBPFQzLNr37Bie` and a published initial supply
-of `1,000,000 PDAO`. These references describe the current evidence surface;
-they do not claim Mainnet launch, market liquidity, or speculative returns.
+PDAO Wallet publishes its payment utility and treasury model in the [wallet whitepaper](https://pdaowallet.com/pdao-wallet-whitepaper.html).
 
 ## How it works
 
@@ -279,7 +273,6 @@ or mainnet readiness unless the referenced document says so explicitly.
 - [Fair voting](docs/fair-voting.md)
 - [Wallet runtime](docs/wallet-runtime.md)
 - [Operational evidence](docs/operational-evidence.generated.md)
-- [PDAO attestation](docs/pdao-attestation.generated.json)
 - [Strategy operations](docs/strategy-operations.md)
 - [Reviewer fast path](docs/reviewer-fast-path.md)
 - [Reviewer surface map](docs/reviewer-surface-map.md)

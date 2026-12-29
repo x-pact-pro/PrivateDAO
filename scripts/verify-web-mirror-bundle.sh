@@ -59,6 +59,8 @@ for route in "${retired_routes[@]}"; do
 done
 
 crawler_files=(
+  "$TARGET_DIR/boot.txt"
+  "$TARGET_DIR/boot.json"
   "$TARGET_DIR/llms.txt"
   "$TARGET_DIR/llms-full.txt"
   "$TARGET_DIR/llms.json"
@@ -66,7 +68,7 @@ crawler_files=(
   "$TARGET_DIR/sitemap.xml"
 )
 for file in "${crawler_files[@]}"; do
-  [[ -f "$file" ]] || continue
+  [[ -s "$file" ]] || { echo "Missing crawler file: $file" >&2; exit 1; }
   if grep -Eiq 'PDAO_SOL|PrivateDAO Governance Token|PDAO Token Surface|actual live governance mint|token-architecture|pdao-token-surface|browser-wallet-runtime' "$file"; then
     echo "Retired PDAO token or wallet claim remains in crawler surface: $file" >&2
     exit 1

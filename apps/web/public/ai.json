@@ -3,7 +3,7 @@
   "status": "commercial-live / proof-runtime-active",
   "category": "commercial-privacy-and-proof-infrastructure",
   "positioning": "Private decisions. Verifiable outcomes.",
-  "product_thesis": "PrivateDAO helps Web3-native and traditional organizations run sensitive work privately and prove the outcome without exposing the underlying data. Organizations can keep their existing operating model and add Web3 capability where it creates value.",
+  "product_thesis": "PrivateDAO builds blockchain-agnostic solutions for teams moving from Web2 to Web3. Start with an existing approval, payroll or procurement workflow and add a verifiable outcome on a supported network.",
   "customer_paths": {
     "already_in_web3": "Add privacy, organizational controls, confidential workflows, and verifiable outcomes to the wallets, networks, and infrastructure already in use.",
     "not_in_web3_yet": "Start with familiar organizational workflows and add wallets, networks, digital assets, or verifiable outcomes only where they create business value."
@@ -48,8 +48,8 @@
   "contact": "https://privatedao.org/contact/",
   "agent_exchange": {
     "name": "PrivateDAO Agent Exchange",
-    "url": "https://agents.privatedao.org",
-    "mcp_endpoint": "https://agents.privatedao.org/mcp",
+    "url": "https://agents.pdaowallet.com",
+    "mcp_endpoint": "https://agents.pdaowallet.com/mcp",
     "transport": "streamable-http",
     "compatibility": [
       "MCP-compatible clients",
@@ -550,5 +550,6 @@
     "/proof/",
     "/api-status/"
   ],
-  "pdao_wallet": "https://pdaowallet.com/"
+  "pdao_wallet": "https://pdaowallet.com/",
+  "wallet_token_whitepaper": "https://pdaowallet.com/pdao-wallet-whitepaper.html"
 }
