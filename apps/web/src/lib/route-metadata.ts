@@ -23,7 +23,6 @@ const productOgImages: Record<string, string> = {
   "/thesis": "/assets/social/thesis.png",
   "/whitepaper": "/assets/social/whitepaper.png",
   "/investors": "/assets/social/investors.png",
-  "/token": "/assets/social/pdao.png",
   "/confidential-payroll": "/assets/social/payroll.png",
   "/private-treasury": "/assets/social/treasury.png",
   "/private-governance": "/assets/social/governance.png",
