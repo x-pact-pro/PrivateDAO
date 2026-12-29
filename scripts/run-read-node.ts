@@ -231,7 +231,6 @@ type PilotRequestRow = {
 };
 
 type CommercialLicenseType = "TRIAL" | "COMMUNITY" | "PROFESSIONAL" | "ORGANIZATION" | "ENTERPRISE";
-type CommercialPaymentAsset = "USDC_SOL" | "PDAO_SOL" | "USDC_ETH" | "SOL" | "ETH" | "BTC" | "WBTC" | "ZEC" | "USDT" | "DAI";
 
 const commercialTrialDays = Math.max(1, Number(process.env.PD_TRIAL_DAYS || 7));
 const defaultSolanaTreasury = "4gEqyhhdmLpgye8ubJzzD4zcNsY7JQoiLBBqnBHoYeUt";
@@ -3538,7 +3537,6 @@ function commercialAssetFor(raw: string) {
   const zcashTreasury = process.env.PD_ZCASH_TREASURY?.trim() || "";
   const assets: Record<CommercialPaymentAsset, { label: string; network: string; treasuryAddress: string; primary: boolean }> = {
     USDC_SOL: { label: "USDC on Solana", network: "Solana", treasuryAddress: solanaTreasury, primary: true },
-    PDAO_SOL: { label: "PDAO on Solana", network: "Solana", treasuryAddress: solanaTreasury, primary: true },
     USDC_ETH: { label: "USDC on Ethereum", network: "Ethereum", treasuryAddress: ethereumTreasury, primary: true },
     SOL: { label: "SOL", network: "Solana", treasuryAddress: solanaTreasury, primary: true },
     ETH: { label: "ETH", network: "Ethereum", treasuryAddress: ethereumTreasury, primary: true },
@@ -3563,14 +3561,6 @@ function persistCommercialOrders() {
 
 function commercialSolanaAmount(asset: string, priceUsd: number | null, plan: string) {
   if (asset === "USDC_SOL") return { amountAtomic: String(Math.round(Number(priceUsd || 0) * 1_000_000)), amountDisplay: Number(priceUsd || 0), decimals: 6, mint: process.env.PD_SOLANA_USDC_MINT?.trim() || "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" };
-  if (asset === "PDAO_SOL") {
-    const decimals = Number(process.env.PD_ACCEPTED_TOKEN_DECIMALS || 0);
-    const configuredAmount = Number(process.env[`PD_PLAN_${plan}_PDAO`] || 0);
-    if (!Number.isInteger(decimals) || decimals < 0 || decimals > 18) throw new Error("PD_ACCEPTED_TOKEN_DECIMALS must be configured for PDAO payments.");
-    if (!Number.isFinite(configuredAmount) || configuredAmount <= 0) throw new Error(`PD_PLAN_${plan}_PDAO must be configured before accepting PDAO payments.`);
-    const amountAtomic = BigInt(Math.round(configuredAmount * 10 ** decimals));
-    return { amountAtomic: amountAtomic.toString(), amountDisplay: configuredAmount, decimals, mint: process.env.PD_ACCEPTED_TOKEN_MINT?.trim() || "" };
-  }
   if (asset === "SOL") {
     const solUsd = Number(process.env.PD_SOL_USD_PRICE || 0);
     if (!Number.isFinite(solUsd) || solUsd <= 0) throw new Error("PD_SOL_USD_PRICE must be configured before accepting commercial SOL payments.");
@@ -3616,7 +3606,7 @@ async function verifyCommercialSolanaOrder(order: CommercialOrder, signature: st
     return { ...transfer, ok: transfer.ok, providerEndpoint: fetched.endpoint, confirmations: fetched.confirmations, requiredConfirmations: minimumConfirmations };
   }
 
-  const mint = order.asset === "PDAO_SOL" ? process.env.PD_ACCEPTED_TOKEN_MINT?.trim() || "" : process.env.PD_SOLANA_USDC_MINT?.trim() || "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
+  const mint = process.env.PD_SOLANA_USDC_MINT?.trim() || "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v";
   if (!mint) return { ok: false, reason: "Accepted token mint is not configured." };
   const treasuryAccounts = await new Connection(fetched.endpoint, "confirmed").getParsedTokenAccountsByOwner(new PublicKey(order.treasuryAddress), { mint: new PublicKey(mint) });
   const treasuryTokenAccounts = new Set(treasuryAccounts.value.map((account) => account.pubkey.toBase58()));
@@ -4093,7 +4083,7 @@ function commercialCheckoutStatus() {
     trialDays: commercialTrialDays,
     paymentMethods: {
       bankTransfer: "Invoice-led through official PrivateDAO contacts.",
-      crypto: ["USDC_SOL", "PDAO_SOL", "USDC_ETH", "SOL", "ETH", "BTC", "WBTC", "ZEC", "USDT", "DAI"],
+      crypto: ["USDC_SOL", "USDC_ETH", "SOL", "ETH", "BTC", "WBTC", "ZEC", "USDT", "DAI"],
     },
     licenseProtection: {
       model: "signed organization-bound license",
@@ -4116,7 +4106,6 @@ function commercialCheckoutStatus() {
       renew: "/api/v1/commercial/orders/renew",
       package: "/api/v1/commercial/orders/{orderId}/package",
       legacyHashVerification: "disabled",
-      acceptedSolanaToken: { symbol: process.env.PD_ACCEPTED_TOKEN_SYMBOL || "PDAO", mint: process.env.PD_ACCEPTED_TOKEN_MINT || null, decimals: Number(process.env.PD_ACCEPTED_TOKEN_DECIMALS || 0) || null },
       confirmationPolicy: { commitment: process.env.PD_REQUIRED_COMMITMENT || "finalized", confirmations: Number(process.env.PD_REQUIRED_CONFIRMATIONS || process.env.PD_PAYMENT_MIN_CONFIRMATIONS || 32) },
     },
   };
