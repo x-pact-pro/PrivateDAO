@@ -326,13 +326,15 @@ gates.
 - Site execution route inventory: <https://privatedao.org/documents/site-execution-route-inventory-2026-05-27/>
 
 The public site is the commercial surface; this repository is the
-implementation, evidence, and review surface. PrivateDAO's retired token route
-is not a current product surface. PrivateDAO Testnet governance and engineering
-evidence belong to this project and do not describe the separate PDAO Wallet
-token, its Mainnet utility, or its treasury model. Use the PDAO Wallet links
-above for current wallet and token information. The current PrivateDAO evidence
-record signs from a Solana Testnet wallet and must not be read as Mainnet
-execution or as a claim that every network is write-enabled.
+implementation, evidence, and review surface. For route continuity, historical
+links stay alive as bridges only where the route inventory maps them to a
+current page; the retired `/token/` route returns 410 and is not a bridge.
+PrivateDAO Testnet governance and engineering evidence belong to this project
+and do not describe the separate PDAO Wallet token, its Mainnet utility, or its
+treasury model. Use the PDAO Wallet links above for current wallet and token
+information. The current PrivateDAO evidence record signs from a Solana Testnet
+wallet and must not be read as Mainnet execution or as a claim that every
+network is write-enabled.
 
 ## Review and Colosseum access
 
